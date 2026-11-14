@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sports TV - Premium Live Player</title>
+    <title>Live Stream Player</title>
     <!-- Shaka Player Library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.3.6/shaka-player.ui.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.3.6/controls.min.css">
     
     <style>
-        :root { --bg: #0f0f13; --card: #1c1c24; --text: #fff; --brand: #e50914; }
-        body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        :root { --bg: #000; --text: #fff; --brand: #e50914; }
+        body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Segoe UI', Tahoma, Geneva, sans-serif; overflow: hidden; }
         
         /* Overlay Loading */
         #overlay { position: fixed; inset: 0; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999; }
@@ -22,23 +22,12 @@
         #status.show { opacity: 1; }
         #status.err { background: #d32f2f; }
         
-        /* Channel List UI */
-        #channel-list { display: none; padding: 20px; max-width: 1200px; margin: 0 auto; }
-        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 10px; }
-        #channel-search { padding: 10px 15px; border-radius: 8px; border: 1px solid #333; background: var(--card); color: white; width: 100%; max-width: 300px; outline: none; }
-        #channel-search:focus { border-color: var(--brand); }
-        
-        #ch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; }
-        .ch-card { display: flex; align-items: center; padding: 15px; background: var(--card); border-radius: 10px; text-decoration: none; color: white; transition: 0.2s; border: 1px solid transparent; cursor: pointer; }
-        .ch-card:hover { border-color: var(--brand); transform: translateY(-3px); box-shadow: 0 4px 12px rgba(229, 9, 20, 0.2); }
-        .ch-num { background: #333; padding: 5px 10px; border-radius: 5px; margin-right: 15px; font-weight: bold; font-size: 12px; }
-        .ch-name { font-size: 15px; font-weight: 500; }
-        
         /* Player UI */
-        #pc { display: none; width: 100%; height: 100vh; background: black; position: relative; }
+        #pc { display: none; width: 100vw; height: 100vh; background: black; }
         #v { width: 100%; height: 100%; }
-        .back-btn { position: absolute; top: 20px; left: 20px; background: rgba(0,0,0,0.6); color: white; padding: 10px 15px; text-decoration: none; border-radius: 5px; z-index: 10; border: 1px solid rgba(255,255,255,0.2); font-size: 14px; font-weight: bold; }
-        .back-btn:hover { background: rgba(229, 9, 20, 0.8); }
+        
+        /* Empty State Message */
+        #empty-state { display: none; text-align: center; margin-top: 40vh; color: #555; font-size: 20px; }
     </style>
 </head>
 <body>
@@ -46,26 +35,17 @@
     <!-- Loading Screen -->
     <div id="overlay">
         <div class="spinner"></div>
-        <div id="loadMsg">Fetching Channels...</div>
+        <div id="loadMsg">Loading Stream...</div>
     </div>
 
     <!-- Notifications -->
     <div id="status"></div>
 
-    <!-- Channel List View -->
-    <div id="channel-list">
-        <div class="header">
-            <h2>Live Sports</h2>
-            <input type="text" id="channel-search" placeholder="Search channel...">
-        </div>
-        <div id="ch-count" style="margin-bottom:15px; color:#aaa; font-size:14px;"></div>
-        <div id="ch-empty" hidden>No channels found</div>
-        <div id="ch-grid"></div>
-    </div>
+    <!-- Empty State (If someone visits main site without ID) -->
+    <div id="empty-state">No Stream Selected or Invalid Link</div>
 
-    <!-- Video Player View -->
+    <!-- Video Player View (No Back Button) -->
     <div id="pc">
-        <a href="?" class="back-btn">← Back to Channels</a>
         <video id="v" autoplay></video>
     </div>
 
@@ -78,10 +58,9 @@ var API = "https://sonujson-v7.pages.dev/Data/sports.json";
 var $overlay = document.getElementById("overlay");
 var $loadMsg = document.getElementById("loadMsg");
 var $status  = document.getElementById("status");
-var $list    = document.getElementById("channel-list");
-var $grid    = document.getElementById("ch-grid");
 var $pc      = document.getElementById("pc");
 var $vid     = document.getElementById("v");
+var $empty   = document.getElementById("empty-state");
 var _stTmr   = null;
 
 // UI Helper Functions
@@ -96,6 +75,7 @@ function toast(msg, type, dur){
 function setMsg(m) { if($loadMsg) $loadMsg.textContent = m; }
 function hideOverlay() { if($overlay) $overlay.style.display = "none"; }
 function getChId() { return new URLSearchParams(location.search).get("id") || ""; }
+function showEmptyState() { hideOverlay(); $empty.style.display = "block"; }
 
 // Cookie Handlers
 function rawCookie(c){
@@ -141,51 +121,9 @@ async function loadData(){
   }
 }
 
-// Render Channels Grid
-function renderList(channels){
-  hideOverlay();
-  var $count = document.getElementById("ch-count");
-  var $search = document.getElementById("channel-search");
-  var $empty = document.getElementById("ch-empty");
-
-  function draw(items){
-    $grid.innerHTML = "";
-    items.forEach(function(ch, i){
-      var a = document.createElement("a");
-      a.className = "ch-card";
-      a.href = "?id=" + encodeURIComponent(ch.name || ch.id || i); 
-      
-      var num = document.createElement("span");
-      num.className = "ch-num";
-      num.textContent = i + 1;
-      
-      var name = document.createElement("span");
-      name.className = "ch-name";
-      name.textContent = ch.name || "Channel " + (i+1);
-      
-      a.appendChild(num);
-      a.appendChild(name);
-      $grid.appendChild(a);
-    });
-    if($empty) $empty.hidden = items.length !== 0;
-  }
-
-  function filter(){
-    var query = ($search.value || "").trim().toLowerCase();
-    var items = query ? channels.filter(ch => (ch.name || "").toLowerCase().includes(query)) : channels;
-    $count.textContent = items.length + " channels available";
-    draw(items);
-  }
-
-  if($search) $search.addEventListener("input", filter);
-  filter();
-  $list.style.display = "block";
-}
-
-// Initialize Shaka Player with Fixes
+// Initialize Shaka Player
 async function initPlayer(ch) {
     hideOverlay();
-    $list.style.display = "none";
     $pc.style.display = "block";
     
     shaka.polyfill.installAll();
@@ -197,43 +135,36 @@ async function initPlayer(ch) {
     var player = new shaka.Player($vid);
     var ui = new shaka.ui.Overlay(player, $pc, $vid);
     
-    // 1. Set DRM Keys
+    // Set DRM Keys
     var keys = buildClearKeys(ch);
     if(Object.keys(keys).length > 0){
         player.configure({ drm: { clearKeys: keys } });
     }
 
-    // 2. Cookie Bypass Logic (Network Filter)
+    // Cookie Bypass Logic
     player.getNetworkingEngine().registerRequestFilter(function(type, request) {
         if (type === shaka.net.NetworkingEngine.RequestType.MANIFEST || 
             type === shaka.net.NetworkingEngine.RequestType.SEGMENT) {
             if(ch.cookie) {
-                // Append Cookie to URL query
                 request.uris = request.uris.map(uri => withCookie(uri, rawCookie(ch.cookie)));
             }
         }
     });
 
     try {
-        toast("Loading " + ch.name + "...", "ok", 3000);
-        
-        // Pehle direct play karne ka try karenge
+        toast("Loading Stream...", "ok", 3000);
         await player.load(ch.stream_url);
         $vid.play();
-        toast("Playing Direct Stream", "ok", 2000);
-        
     } catch(e) {
         console.warn("Direct load failed, trying with Proxy...", e);
         try {
-            // 3. CORS Proxy Fallback
             toast("Retrying via Proxy...", "ok", 3000);
             var proxyUrl = 'https://corsproxy.io/?' + encodeURIComponent(ch.stream_url);
             await player.load(proxyUrl);
             $vid.play();
-            toast("Playing via Proxy", "ok", 2000);
         } catch(proxyError) {
             console.error("Playback failed:", proxyError);
-            toast("Error! Needs CORS Extension.", "err", 0);
+            toast("Playback Error", "err", 0);
         }
     }
 }
@@ -241,23 +172,27 @@ async function initPlayer(ch) {
 // Start Application
 async function start(){
     try {
-        var channels = await loadData();
         var id = getChId();
         
-        if(id) {
-            var ch = channels.find(c => (c.name === id || c.id === id || c.id == id));
-            if(ch) initPlayer(ch);
-            else {
-                toast("Channel not found", "err", 0);
-                setTimeout(() => location.href = "?", 2000);
-            }
+        // Agar URL me ID nahi hai, toh JSON fetch hi mat karo, direct error dikha do
+        if(!id) {
+            showEmptyState();
+            return;
+        }
+
+        var channels = await loadData();
+        var ch = channels.find(c => (c.name === id || c.id === id));
+        
+        if(ch) {
+            initPlayer(ch);
         } else {
-            renderList(channels);
+            showEmptyState();
+            toast("Invalid Channel Link", "err", 0);
         }
     } catch(e) {
         console.error(e);
-        setMsg("Failed to load channels");
-        toast("Error loading JSON", "err", 0);
+        showEmptyState();
+        toast("System Error", "err", 0);
     }
 }
 
