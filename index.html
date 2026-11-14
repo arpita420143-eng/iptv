@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sports TV - Premium Player</title>
-    <!-- Shaka Player UI & CSS -->
+    <title>Sports TV - Premium Live Player</title>
+    <!-- Shaka Player Library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.3.6/shaka-player.ui.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.3.6/controls.min.css">
     
@@ -12,11 +12,12 @@
         :root { --bg: #0f0f13; --card: #1c1c24; --text: #fff; --brand: #e50914; }
         body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
         
-        /* Overlay & Toasts */
+        /* Overlay Loading */
         #overlay { position: fixed; inset: 0; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999; }
         .spinner { border: 4px solid rgba(255,255,255,0.1); border-left-color: var(--brand); border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; margin-bottom: 15px; }
         @keyframes spin { 100% { transform: rotate(360deg); } }
         
+        /* Toast Notifications */
         #status { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #333; padding: 10px 20px; border-radius: 20px; font-size: 14px; opacity: 0; transition: opacity 0.3s; z-index: 1000; pointer-events: none; }
         #status.show { opacity: 1; }
         #status.err { background: #d32f2f; }
@@ -27,31 +28,31 @@
         #channel-search { padding: 10px 15px; border-radius: 8px; border: 1px solid #333; background: var(--card); color: white; width: 100%; max-width: 300px; outline: none; }
         #channel-search:focus { border-color: var(--brand); }
         
-        #ch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
-        .ch-card { display: flex; align-items: center; padding: 15px; background: var(--card); border-radius: 10px; text-decoration: none; color: white; transition: 0.2s; border: 1px solid transparent; }
-        .ch-card:hover { border-color: var(--brand); transform: translateY(-3px); }
+        #ch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; }
+        .ch-card { display: flex; align-items: center; padding: 15px; background: var(--card); border-radius: 10px; text-decoration: none; color: white; transition: 0.2s; border: 1px solid transparent; cursor: pointer; }
+        .ch-card:hover { border-color: var(--brand); transform: translateY(-3px); box-shadow: 0 4px 12px rgba(229, 9, 20, 0.2); }
         .ch-num { background: #333; padding: 5px 10px; border-radius: 5px; margin-right: 15px; font-weight: bold; font-size: 12px; }
         .ch-name { font-size: 15px; font-weight: 500; }
         
         /* Player UI */
-        #pc { display: none; width: 100%; height: 100vh; background: black; }
+        #pc { display: none; width: 100%; height: 100vh; background: black; position: relative; }
         #v { width: 100%; height: 100%; }
-        .back-btn { position: absolute; top: 20px; left: 20px; background: rgba(0,0,0,0.6); color: white; padding: 10px 15px; text-decoration: none; border-radius: 5px; z-index: 10; border: 1px solid rgba(255,255,255,0.2); }
+        .back-btn { position: absolute; top: 20px; left: 20px; background: rgba(0,0,0,0.6); color: white; padding: 10px 15px; text-decoration: none; border-radius: 5px; z-index: 10; border: 1px solid rgba(255,255,255,0.2); font-size: 14px; font-weight: bold; }
         .back-btn:hover { background: rgba(229, 9, 20, 0.8); }
     </style>
 </head>
 <body>
 
-    <!-- Loading Overlay -->
+    <!-- Loading Screen -->
     <div id="overlay">
         <div class="spinner"></div>
         <div id="loadMsg">Fetching Channels...</div>
     </div>
 
-    <!-- Status Toast -->
+    <!-- Notifications -->
     <div id="status"></div>
 
-    <!-- Channels View -->
+    <!-- Channel List View -->
     <div id="channel-list">
         <div class="header">
             <h2>Live Sports</h2>
@@ -62,7 +63,7 @@
         <div id="ch-grid"></div>
     </div>
 
-    <!-- Player View -->
+    <!-- Video Player View -->
     <div id="pc">
         <a href="?" class="back-btn">← Back to Channels</a>
         <video id="v" autoplay></video>
@@ -83,6 +84,7 @@ var $pc      = document.getElementById("pc");
 var $vid     = document.getElementById("v");
 var _stTmr   = null;
 
+// UI Helper Functions
 function toast(msg, type, dur){
   $status.innerHTML = msg;
   $status.className = "show " + (type || "ok");
@@ -91,12 +93,11 @@ function toast(msg, type, dur){
     _stTmr = setTimeout(function(){ $status.className = ""; }, dur || 4000);
   }
 }
+function setMsg(m) { if($loadMsg) $loadMsg.textContent = m; }
+function hideOverlay() { if($overlay) $overlay.style.display = "none"; }
+function getChId() { return new URLSearchParams(location.search).get("id") || ""; }
 
-function setMsg(m)    { if($loadMsg) $loadMsg.textContent = m; }
-function hideOverlay(){ if($overlay) $overlay.style.display = "none"; }
-function getChId()    { return new URLSearchParams(location.search).get("id") || ""; }
-
-// Cookie logic (The Masterstroke)
+// Cookie Handlers
 function rawCookie(c){
   return c && c.startsWith("__hdnea__=") ? c.slice(10) : (c || "");
 }
@@ -129,13 +130,18 @@ function buildClearKeys(ch){
   return out;
 }
 
+// Fetch JSON API
 async function loadData(){
-  var r = await fetch(API, {cache:"no-store"});
-  var d = await r.json();
-  // Fixing structure since API returns array directly, not d.channels
-  return Array.isArray(d) ? d : (d.channels || []); 
+  try {
+      var r = await fetch(API, {cache:"no-store"});
+      var d = await r.json();
+      return Array.isArray(d) ? d : (d.channels || []);
+  } catch (error) {
+      throw error;
+  }
 }
 
+// Render Channels Grid
 function renderList(channels){
   hideOverlay();
   var $count = document.getElementById("ch-count");
@@ -147,7 +153,7 @@ function renderList(channels){
     items.forEach(function(ch, i){
       var a = document.createElement("a");
       a.className = "ch-card";
-      a.href = "?id=" + encodeURIComponent(ch.name || i); // Using name as ID if no ID exists
+      a.href = "?id=" + encodeURIComponent(ch.name || ch.id || i); 
       
       var num = document.createElement("span");
       num.className = "ch-num";
@@ -167,7 +173,7 @@ function renderList(channels){
   function filter(){
     var query = ($search.value || "").trim().toLowerCase();
     var items = query ? channels.filter(ch => (ch.name || "").toLowerCase().includes(query)) : channels;
-    $count.textContent = items.length + " channels";
+    $count.textContent = items.length + " channels available";
     draw(items);
   }
 
@@ -176,44 +182,70 @@ function renderList(channels){
   $list.style.display = "block";
 }
 
+// Initialize Shaka Player with Fixes
 async function initPlayer(ch) {
     hideOverlay();
     $list.style.display = "none";
     $pc.style.display = "block";
     
+    shaka.polyfill.installAll();
+    if (!shaka.Player.isBrowserSupported()) {
+        toast("Browser not supported!", "err", 0);
+        return;
+    }
+
     var player = new shaka.Player($vid);
     var ui = new shaka.ui.Overlay(player, $pc, $vid);
     
-    // Set DRM Keys
+    // 1. Set DRM Keys
     var keys = buildClearKeys(ch);
     if(Object.keys(keys).length > 0){
         player.configure({ drm: { clearKeys: keys } });
     }
 
-    // Attach Cookie to URL to bypass CORS/Headers issues
+    // 2. Cookie Bypass Logic (Network Filter)
     player.getNetworkingEngine().registerRequestFilter(function(type, request) {
-        if(ch.cookie) {
-            request.uris = request.uris.map(uri => withCookie(uri, rawCookie(ch.cookie)));
+        if (type === shaka.net.NetworkingEngine.RequestType.MANIFEST || 
+            type === shaka.net.NetworkingEngine.RequestType.SEGMENT) {
+            if(ch.cookie) {
+                // Append Cookie to URL query
+                request.uris = request.uris.map(uri => withCookie(uri, rawCookie(ch.cookie)));
+            }
         }
     });
 
     try {
-        toast("Loading " + ch.name + "...", "ok", 2000);
+        toast("Loading " + ch.name + "...", "ok", 3000);
+        
+        // Pehle direct play karne ka try karenge
         await player.load(ch.stream_url);
+        $vid.play();
+        toast("Playing Direct Stream", "ok", 2000);
+        
     } catch(e) {
-        console.error(e);
-        toast("Playback Error. See console.", "err", 0);
+        console.warn("Direct load failed, trying with Proxy...", e);
+        try {
+            // 3. CORS Proxy Fallback
+            toast("Retrying via Proxy...", "ok", 3000);
+            var proxyUrl = 'https://corsproxy.io/?' + encodeURIComponent(ch.stream_url);
+            await player.load(proxyUrl);
+            $vid.play();
+            toast("Playing via Proxy", "ok", 2000);
+        } catch(proxyError) {
+            console.error("Playback failed:", proxyError);
+            toast("Error! Needs CORS Extension.", "err", 0);
+        }
     }
 }
 
+// Start Application
 async function start(){
     try {
         var channels = await loadData();
         var id = getChId();
         
         if(id) {
-            // Find channel by ID or Name
-            var ch = channels.find(c => (c.name === id || c.id === id));
+            var ch = channels.find(c => (c.name === id || c.id === id || c.id == id));
             if(ch) initPlayer(ch);
             else {
                 toast("Channel not found", "err", 0);
@@ -224,8 +256,8 @@ async function start(){
         }
     } catch(e) {
         console.error(e);
-        setMsg("Failed to load JSON");
-        toast("Error loading channels", "err", 0);
+        setMsg("Failed to load channels");
+        toast("Error loading JSON", "err", 0);
     }
 }
 
