@@ -1,121 +1,237 @@
-<!DOCTYPE html><html lang="en"><head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>TG_@MKSsports_3</title>
-<!-- Google tag (gtag.js) -->
-<script async="" src=""></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-SMZXC121E6');
-</script>
-<style>
-html,body{
-margin:0;
-padding:0;
-background:#000;
-overflow:hidden;
-width:100%;
-height:100%;
-}
-
-#main-iframe{
-width:100%;
-height:100%;
-border:none;
-display:block;
-position:absolute;
-top:0;
-left:0;
-}
-
-.telegram-btn{
-position:absolute;
-top:15px;
-left:15px;
-z-index:9999;
-display:flex;
-align-items:center;
-gap:12px;
-background:linear-gradient(135deg,#1e88e5,#1565c0);
-padding:10px 16px;
-border-radius:14px;
-text-decoration:none;
-color:#fff;
-font-size:16px;
-font-weight:600;
-font-family:Arial,sans-serif;
-box-shadow:0 6px 18px rgba(0,0,0,0.5);
-}
-
-.telegram-icon{
-width:34px;
-height:34px;
-background:rgba(255,255,255,0.15);
-border-radius:50%;
-display:flex;
-align-items:center;
-justify-content:center;
-border:2px solid #fff;
-}
-
-.telegram-icon svg{
-width:18px;
-height:18px;
-fill:#fff;
-}
-
-.error-msg{
-color:white;
-text-align:center;
-font-family:sans-serif;
-margin-top:20px;
-position:absolute;
-width:100%;
-top:50%;
-transform:translateY(-50%);
-}
-</style>
-<style type="text/css">* {user-select: auto !important; -webkit-user-select: auto !important;}</style><input type="hidden" id="inject_idm_text_selection"><style></style></head>
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports TV - Premium Player</title>
+    <!-- Shaka Player UI & CSS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.3.6/shaka-player.ui.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.3.6/controls.min.css">
+    
+    <style>
+        :root { --bg: #0f0f13; --card: #1c1c24; --text: #fff; --brand: #e50914; }
+        body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        /* Overlay & Toasts */
+        #overlay { position: fixed; inset: 0; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999; }
+        .spinner { border: 4px solid rgba(255,255,255,0.1); border-left-color: var(--brand); border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; margin-bottom: 15px; }
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+        
+        #status { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #333; padding: 10px 20px; border-radius: 20px; font-size: 14px; opacity: 0; transition: opacity 0.3s; z-index: 1000; pointer-events: none; }
+        #status.show { opacity: 1; }
+        #status.err { background: #d32f2f; }
+        
+        /* Channel List UI */
+        #channel-list { display: none; padding: 20px; max-width: 1200px; margin: 0 auto; }
+        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 10px; }
+        #channel-search { padding: 10px 15px; border-radius: 8px; border: 1px solid #333; background: var(--card); color: white; width: 100%; max-width: 300px; outline: none; }
+        #channel-search:focus { border-color: var(--brand); }
+        
+        #ch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+        .ch-card { display: flex; align-items: center; padding: 15px; background: var(--card); border-radius: 10px; text-decoration: none; color: white; transition: 0.2s; border: 1px solid transparent; }
+        .ch-card:hover { border-color: var(--brand); transform: translateY(-3px); }
+        .ch-num { background: #333; padding: 5px 10px; border-radius: 5px; margin-right: 15px; font-weight: bold; font-size: 12px; }
+        .ch-name { font-size: 15px; font-weight: 500; }
+        
+        /* Player UI */
+        #pc { display: none; width: 100%; height: 100vh; background: black; }
+        #v { width: 100%; height: 100%; }
+        .back-btn { position: absolute; top: 20px; left: 20px; background: rgba(0,0,0,0.6); color: white; padding: 10px 15px; text-decoration: none; border-radius: 5px; z-index: 10; border: 1px solid rgba(255,255,255,0.2); }
+        .back-btn:hover { background: rgba(229, 9, 20, 0.8); }
+    </style>
+</head>
 <body>
 
-<a href="https://t.me/MKSsports_3" target="_blank" class="telegram-btn">
+    <!-- Loading Overlay -->
+    <div id="overlay">
+        <div class="spinner"></div>
+        <div id="loadMsg">Fetching Channels...</div>
+    </div>
 
-<div class="telegram-icon">
-<svg viewBox="0 0 24 24">
-<path d="M9.993 15.674l-.398 5.604c.57 0 .817-.245 1.113-.54l2.67-2.557 5.53 4.047c1.014.558 1.734.264 1.987-.939l3.6-16.86.001-.001c.3-1.4-.506-1.95-1.496-1.58L1.27 9.64c-1.37.53-1.35 1.29-.233 1.64l5.68 1.77L19.29 5.73c.59-.39 1.13-.175.69.215"></path>
-</svg>
-</div>
+    <!-- Status Toast -->
+    <div id="status"></div>
 
-<span>Join our Channel</span>
+    <!-- Channels View -->
+    <div id="channel-list">
+        <div class="header">
+            <h2>Live Sports</h2>
+            <input type="text" id="channel-search" placeholder="Search channel...">
+        </div>
+        <div id="ch-count" style="margin-bottom:15px; color:#aaa; font-size:14px;"></div>
+        <div id="ch-empty" hidden>No channels found</div>
+        <div id="ch-grid"></div>
+    </div>
 
-</a>
+    <!-- Player View -->
+    <div id="pc">
+        <a href="?" class="back-btn">← Back to Channels</a>
+        <video id="v" autoplay></video>
+    </div>
 
-<iframe id="main-iframe" allowfullscreen="" allow="encrypted-media; fullscreen; autoplay" src="https://ci365.pages.dev/star?id=STEN3"></iframe>
 <script>
-window.addEventListener('DOMContentLoaded',()=>{
+(function(){
+"use strict";
 
-const join = confirm("Join Our Telegram Channel");
+var API = "https://sonujson-v7.pages.dev/Data/sports.json";
 
-if(join){
-location.href = "https://t.me/MKSsports_3";
+var $overlay = document.getElementById("overlay");
+var $loadMsg = document.getElementById("loadMsg");
+var $status  = document.getElementById("status");
+var $list    = document.getElementById("channel-list");
+var $grid    = document.getElementById("ch-grid");
+var $pc      = document.getElementById("pc");
+var $vid     = document.getElementById("v");
+var _stTmr   = null;
+
+function toast(msg, type, dur){
+  $status.innerHTML = msg;
+  $status.className = "show " + (type || "ok");
+  if(_stTmr) clearTimeout(_stTmr);
+  if(dur !== 0){
+    _stTmr = setTimeout(function(){ $status.className = ""; }, dur || 4000);
+  }
 }
 
-function showError(msg){
-const h2=document.createElement('h2');
-h2.className='error-msg';
-h2.innerText=msg;
-document.body.appendChild(h2);
-iframe.style.display='none';
-const badge=document.querySelector('.telegram-btn');
-if(badge) badge.style.display='none';
+function setMsg(m)    { if($loadMsg) $loadMsg.textContent = m; }
+function hideOverlay(){ if($overlay) $overlay.style.display = "none"; }
+function getChId()    { return new URLSearchParams(location.search).get("id") || ""; }
+
+// Cookie logic (The Masterstroke)
+function rawCookie(c){
+  return c && c.startsWith("__hdnea__=") ? c.slice(10) : (c || "");
+}
+function withCookie(u, r){
+  if(!u || !r) return u;
+  if(u.indexOf("__hdnea__") !== -1) return u;
+  return u + (u.indexOf("?") !== -1 ? "&" : "?") + "__hdnea__=" + r;
 }
 
-});
+// DRM Keys Logic
+function normalizeKidKey(kid, key){
+  if(typeof kid !== "string" || typeof key !== "string") return null;
+  return { kid: kid.trim().toLowerCase(), key: key.trim().toLowerCase() };
+}
+
+function buildClearKeys(ch){
+  var out = {};
+  if(Array.isArray(ch.sonuxs) && ch.sonuxs.length > 0){
+    ch.sonuxs.forEach(function(entry){
+      if(typeof entry !== "string") return;
+      var parts = entry.split(":");
+      if(parts.length < 2) return;
+      var pair = normalizeKidKey(parts[0], parts[1]);
+      if(pair) out[pair.kid] = pair.key;
+    });
+  } else if (ch.key_id && ch.key) {
+      var single = normalizeKidKey(ch.key_id, ch.key);
+      if(single) out[single.kid] = single.key;
+  }
+  return out;
+}
+
+async function loadData(){
+  var r = await fetch(API, {cache:"no-store"});
+  var d = await r.json();
+  // Fixing structure since API returns array directly, not d.channels
+  return Array.isArray(d) ? d : (d.channels || []); 
+}
+
+function renderList(channels){
+  hideOverlay();
+  var $count = document.getElementById("ch-count");
+  var $search = document.getElementById("channel-search");
+  var $empty = document.getElementById("ch-empty");
+
+  function draw(items){
+    $grid.innerHTML = "";
+    items.forEach(function(ch, i){
+      var a = document.createElement("a");
+      a.className = "ch-card";
+      a.href = "?id=" + encodeURIComponent(ch.name || i); // Using name as ID if no ID exists
+      
+      var num = document.createElement("span");
+      num.className = "ch-num";
+      num.textContent = i + 1;
+      
+      var name = document.createElement("span");
+      name.className = "ch-name";
+      name.textContent = ch.name || "Channel " + (i+1);
+      
+      a.appendChild(num);
+      a.appendChild(name);
+      $grid.appendChild(a);
+    });
+    if($empty) $empty.hidden = items.length !== 0;
+  }
+
+  function filter(){
+    var query = ($search.value || "").trim().toLowerCase();
+    var items = query ? channels.filter(ch => (ch.name || "").toLowerCase().includes(query)) : channels;
+    $count.textContent = items.length + " channels";
+    draw(items);
+  }
+
+  if($search) $search.addEventListener("input", filter);
+  filter();
+  $list.style.display = "block";
+}
+
+async function initPlayer(ch) {
+    hideOverlay();
+    $list.style.display = "none";
+    $pc.style.display = "block";
+    
+    var player = new shaka.Player($vid);
+    var ui = new shaka.ui.Overlay(player, $pc, $vid);
+    
+    // Set DRM Keys
+    var keys = buildClearKeys(ch);
+    if(Object.keys(keys).length > 0){
+        player.configure({ drm: { clearKeys: keys } });
+    }
+
+    // Attach Cookie to URL to bypass CORS/Headers issues
+    player.getNetworkingEngine().registerRequestFilter(function(type, request) {
+        if(ch.cookie) {
+            request.uris = request.uris.map(uri => withCookie(uri, rawCookie(ch.cookie)));
+        }
+    });
+
+    try {
+        toast("Loading " + ch.name + "...", "ok", 2000);
+        await player.load(ch.stream_url);
+    } catch(e) {
+        console.error(e);
+        toast("Playback Error. See console.", "err", 0);
+    }
+}
+
+async function start(){
+    try {
+        var channels = await loadData();
+        var id = getChId();
+        
+        if(id) {
+            // Find channel by ID or Name
+            var ch = channels.find(c => (c.name === id || c.id === id));
+            if(ch) initPlayer(ch);
+            else {
+                toast("Channel not found", "err", 0);
+                setTimeout(() => location.href = "?", 2000);
+            }
+        } else {
+            renderList(channels);
+        }
+    } catch(e) {
+        console.error(e);
+        setMsg("Failed to load JSON");
+        toast("Error loading channels", "err", 0);
+    }
+}
+
+document.addEventListener('DOMContentLoaded', start);
+
+})();
 </script>
-
-
-</body></html>
+</body>
+</html>
