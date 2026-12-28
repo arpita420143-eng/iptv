@@ -208,6 +208,11 @@
 
 
 
+    
+
+
+
+
     <script>
         (function () {
             let allChannels = [];
@@ -240,14 +245,16 @@
 
             async function loadJSON() {
                 try {
-                    const res = await fetch('/jstr4web.json');
-                    allChannels = await res.json();
+                    const res = await fetch('https://gikotv.amitbala1993.workers.dev/jstr4web.json', { cache: 'no-store' });
+                    const data = await res.json();
+                    allChannels = Array.isArray(data) ? data : (data.channels || []);
                     extractCategories();
                     renderCategories();
                     updateBookmarkCount();
                     filterAndRender();
                     detectUserCountry();
-                } catch {
+                } catch (err) {
+                    console.error(err);
                     grid.innerHTML = `<div class="empty-box">Could not load channels. Please refresh.</div>`;
                 }
             }
