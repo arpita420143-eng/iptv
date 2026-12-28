@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>MKS Sports Player</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.7.11/shaka-player.ui.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.7.11/controls.min.css">
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    background: #050608;
+    width: 100vw;
+    height: 100dvh;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  .shaka-video-container {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100dvh;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden !important;
+  }
+
+  video {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    background: #000;
+    transition: object-fit 0.15s ease;
+  }
+
+  #video.fit-contain { object-fit: contain !important; }
+  #video.fit-cover, #player-container.full-cover #video { object-fit: cover !important; }
+  #video.fit-stretch, #player-container.full-stretch #video { object-fit: fill !important; }
+
+  #player-container:fullscreen, #player-container:-webkit-full-screen {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    background: #000 !important;
+  }
+
+  /* Clean Red Accent for Shaka Controls */
+  .shaka-range-element { accent-color: #e50914; }
+
+  /* Sleek Top-Left Brand Badge (Auto-hides with Fit button) */
+  .mks-badge {
+    position: absolute;
+    top: calc(12px + env(safe-area-inset-top));
+    left: calc(12px + env(safe-area-inset-left));
+    z-index: 1000;
+    background: rgba(10, 12, 18, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #fff;
+    padding: 7px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+
+  .mks-badge span { color: #e50914; }
+  .live-dot {
+    width: 7px; height: 7px; border-radius: 50%; background: #e50914;
+    animation: pulse 1.2s infinite;
+  }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+  /* Modern Glass Fit Button */
+  .video-fit-btn {
+    position: absolute;
+    top: calc(12px + env(safe-area-inset-top));
+    right: calc(12px + env(safe-area-inset-right));
+    z-index: 1000;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: rgba(10, 12, 18, 0.72);
+    color: #fff;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 10px;
+    padding: 8px 13px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: opacity 0.25s ease, transform 0.1s ease;
+  }
+
+  .video-fit-btn:active { transform: scale(0.95); }
+
+  .controls-hidden {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+</style>
+</head>
+<body>
+
+<div class="shaka-video-container" id="player-container">
+  <div id="mksBadge" class="mks-badge">
+    <div class="live-dot"></div> MKS <span>SPORTS</span>
+  </div>
+  <button id="videoFitBtn" class="video-fit-btn" type="button">FIT: CONTAIN</button>
+  <video id="video" autoplay playsinline preload="metadata"></video>
+</div>
+
+
+<script>
+const CHANNELS_URL       = "/jstr4web.json";
+const COOKIE_STAR_SPORTS = "https://allinonereborn2.online/jtv-fetch/jstarcookie/cookie2.json";
+
+function extractStarCookie(data, channelId) {
+  const results = [
+    ...(Array.isArray(data?.successful_results) ? data.successful_results : []),
+    ...(Array.isArray(data?.failed_results) ? data.failed_results : [])
+  ];
+  for (const item of results) {
+    if (String(item?.channel_id) !== String(channelId)) continue;
+    const finalUrl = item?.error_details?.final_url || item?.final_url || "";
+    const match = finalUrl.match(/[?&]__hdnea__=([^&]+)/) || finalUrl.match(/__hdnea__=([^&]+)/);
+    if (match) return "__hdnea__=" + match[1];
+  }
+  return "";
+}
+
+async function fetchConfig() {
+  try {
+    const channelRes = await fetch(CHANNELS_URL, {
+      cache: "no-store",
+      headers: { "X-Requested-With": "XMLHttpRequest" }
+    });
+    const channelText = await channelRes.text();
+    const channelJson = channelText.trim().startsWith('[') ? channelText : '[' + channelText + ']';
+    const channelList = JSON.parse(channelJson);
+
+    const channelId = new URLSearchParams(location.search).get("id");
+    const channelData = channelList.find(c => String(c.id) === String(channelId));
+    if (!channelData) return null;
+
+    const streamUrls = [channelData.url, channelData.url1, channelData.url2, channelData.url3]
+      .filter(Boolean)
+      .map(u => u.replace('bpk-tv//', 'bpk-tv/'));
+
+    let starCookie = "";
+    try {
+      const res = await fetch(COOKIE_STAR_SPORTS, { cache: "no-store" });
+      const data = await res.json();
+      starCookie = extractStarCookie(data, channelId);
+    } catch (e) {
+      console.warn("Cookie fetch failed");
+    }
+
+    return { channelData, channelId, streamUrls, starCookie };
+  } catch (err) {
+    console.error("Config error:", err);
+    return null;
+  }
+}
+
+document.addEventListener("DOMContentLoaded", async () => {
+  const cfg = await fetchConfig();
+  if (!cfg) return;
+
+  const { channelData, streamUrls, starCookie } = cfg;
+  if (channelData.name) document.title = channelData.name + " - MKS Sports";
+
+  shaka.polyfill.installAll();
+  if (!shaka.Player.isBrowserSupported()) return;
+
+  const videoEl     = document.getElementById("video");
+  const container   = document.getElementById("player-container");
+  const videoFitBtn = document.getElementById("videoFitBtn");
+  const mksBadge    = document.getElementById("mksBadge");
+
+  const fitModes = [
+    { key: "contain", label: "FIT: CONTAIN" },
+    { key: "cover",   label: "FULL: COVER" },
+    { key: "stretch", label: "FULL: STRETCH" }
+  ];
+  let fitModeIndex = 0;
+
+  async function enterPlayerFullscreen() {
+    try {
+      if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+        if (container.requestFullscreen) await container.requestFullscreen({ navigationUI: "hide" });
+        else if (container.webkitRequestFullscreen) container.webkitRequestFullscreen();
+        else if (videoEl.webkitEnterFullscreen) videoEl.webkitEnterFullscreen();
+      }
+      if (screen.orientation && screen.orientation.lock) {
+        await screen.orientation.lock("landscape").catch(() => {});
+      }
+    } catch (e) {}
+  }
+
+  function applyFitMode(index, goFullscreen = false) {
+    fitModeIndex = (index + fitModes.length) % fitModes.length;
+    const mode = fitModes[fitModeIndex];
+    videoEl.classList.remove("fit-contain", "fit-cover", "fit-stretch");
+    container.classList.remove("full-cover", "full-stretch");
+    videoEl.classList.add("fit-" + mode.key);
+    if (mode.key === "cover") container.classList.add("full-cover");
+    if (mode.key === "stretch") container.classList.add("full-stretch");
+    videoFitBtn.textContent = mode.label;
+    void videoEl.offsetWidth;
+    if (goFullscreen && mode.key !== "contain") enterPlayerFullscreen();
+  }
+
+  videoFitBtn.addEventListener("click", (ev) => {
+    ev.preventDefault();
+    ev.stopPropagation();
+    const nextIndex = fitModeIndex + 1;
+    const nextMode = fitModes[nextIndex % fitModes.length];
+    applyFitMode(nextIndex, nextMode.key !== "contain");
+  });
+
+  // Auto-hide Fit button & MKS badge after 3 seconds
+  let hideTimer = null;
+  function showOverlayControls() {
+    videoFitBtn.classList.remove("controls-hidden");
+    mksBadge.classList.remove("controls-hidden");
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(() => {
+      videoFitBtn.classList.add("controls-hidden");
+      mksBadge.classList.add("controls-hidden");
+    }, 3000);
+  }
+
+  container.addEventListener("pointerdown", showOverlayControls, { passive: true });
+  container.addEventListener("touchstart", showOverlayControls, { passive: true });
+  videoFitBtn.addEventListener("pointerdown", (e) => { e.stopPropagation(); showOverlayControls(); }, { passive: true });
+  videoEl.addEventListener("playing", showOverlayControls);
+
+  applyFitMode(0);
+
+  const player = new shaka.Player();
+  await player.attach(videoEl);
+  new shaka.ui.Overlay(player, container, videoEl);
+
+  let clearKeysConfig = {};
+  if (Array.isArray(channelData.keys) && channelData.keys.length > 0) {
+    channelData.keys.forEach(k => {
+      if (k.keyId && k.key) clearKeysConfig[k.keyId] = k.key;
+    });
+  } else if (channelData.keyId && channelData.key) {
+    clearKeysConfig[channelData.keyId] = channelData.key;
+  }
+
+  player.configure({
+    drm: { clearKeys: clearKeysConfig },
+    streaming: { lowLatencyMode: true }
+  });
+
+  let activeCookie = "";
+  player.getNetworkingEngine().registerRequestFilter((type, request) => {
+    request.headers["Referer"]    = "https://www.jiotv.com/";
+    request.headers["User-Agent"] = "plaYtv/7.1.5";
+    if (activeCookie &&
+       (type === shaka.net.NetworkingEngine.RequestType.MANIFEST ||
+        type === shaka.net.NetworkingEngine.RequestType.SEGMENT)) {
+      request.uris[0] = request.uris[0].split("?")[0] + "?" + activeCookie;
+    }
+  });
+
+  for (let i = 0; i < streamUrls.length; i++) {
+    activeCookie = starCookie || "";
+    try {
+      await player.load(streamUrls[i]);
+      videoEl.play().catch(() => {});
+      break;
+    } catch (e) {}
+  }
+});
+</script>
+</body>
+</html>
