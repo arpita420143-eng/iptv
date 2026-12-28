@@ -2,52 +2,313 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MKS sports</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MKS Sports - Live</title>
+
     <!-- Shaka Player Library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.3.6/shaka-player.ui.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.3.6/controls.min.css">
-    
+
     <style>
-        :root { --bg: #000; --text: #fff; --brand: #e50914; }
-        body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Segoe UI', Tahoma, Geneva, sans-serif; overflow: hidden; }
-        
-        /* Overlay Loading */
-        #overlay { position: fixed; inset: 0; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999; }
-        .spinner { border: 4px solid rgba(255,255,255,0.1); border-left-color: var(--brand); border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; margin-bottom: 15px; }
+        :root {
+            --bg: #0b0c10;
+            --surface: #14161f;
+            --border: #232634;
+            --text: #ffffff;
+            --muted: #9aa0a6;
+            --brand: #e50914;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Top Navbar */
+        .navbar {
+            background: rgba(20, 22, 31, 0.95);
+            border-bottom: 1px solid var(--border);
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(8px);
+        }
+
+        .brand {
+            font-size: 18px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .brand span {
+            color: var(--brand);
+        }
+
+        .live-pill {
+            background: rgba(229, 9, 20, 0.15);
+            color: #ff4d4d;
+            border: 1px solid rgba(229, 9, 20, 0.4);
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .live-dot {
+            width: 7px;
+            height: 7px;
+            background: #ff2e2e;
+            border-radius: 50%;
+            animation: pulse 1.2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(0.85); }
+        }
+
+        /* Main Wrapper (Laptop Centered, Mobile Full-Width) */
+        .main-container {
+            width: 100%;
+            max-width: 1040px;
+            margin: 0 auto;
+            flex: 1;
+        }
+
+        /* 16:9 Responsive Video Box */
+        .player-box {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #000;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        #pc {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            display: none;
+        }
+
+        #v {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: #000;
+        }
+
+        /* Shaka Player Red Accent */
+        .shaka-range-element {
+            accent-color: var(--brand);
+        }
+
+        /* Channel Info & Controls Bar */
+        .info-card {
+            background: var(--surface);
+            padding: 16px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .ch-details h1 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .ch-details p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .action-btns {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 10px 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: background 0.2s, transform 0.1s;
+        }
+
+        .btn:active { transform: scale(0.98); }
+        .btn-red { background: var(--brand); color: #fff; }
+        .btn-red:hover { background: #c40812; }
+        .btn-dark { background: #232634; color: #fff; }
+        .btn-dark:hover { background: #2f3346; }
+
+        /* Loading Overlay inside Player Box */
+        #overlay {
+            position: absolute;
+            inset: 0;
+            background: #000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 20;
+        }
+
+        .spinner {
+            border: 3px solid rgba(255, 255, 255, 0.12);
+            border-left-color: var(--brand);
+            border-radius: 50%;
+            width: 38px;
+            height: 38px;
+            animation: spin 0.9s linear infinite;
+            margin-bottom: 12px;
+        }
+
         @keyframes spin { 100% { transform: rotate(360deg); } }
-        
+
+        #loadMsg {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        /* Empty / Error State */
+        #empty-state {
+            display: none;
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--muted);
+        }
+
+        #empty-state h2 {
+            color: #fff;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
         /* Toast Notifications */
-        #status { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #333; padding: 10px 20px; border-radius: 20px; font-size: 14px; opacity: 0; transition: opacity 0.3s; z-index: 1000; pointer-events: none; }
+        #status {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #232634;
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: 500;
+            opacity: 0;
+            transition: opacity 0.3s;
+            z-index: 1000;
+            pointer-events: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            white-space: nowrap;
+        }
+
         #status.show { opacity: 1; }
         #status.err { background: #d32f2f; }
-        
-        /* Player UI */
-        #pc { display: none; width: 100vw; height: 100vh; background: black; }
-        #v { width: 100%; height: 100%; }
-        
-        /* Empty State Message */
-        #empty-state { display: none; text-align: center; margin-top: 40vh; color: #555; font-size: 20px; }
+
+        /* Laptop / Desktop Enhancements */
+        @media (min-width: 768px) {
+            .main-container {
+                padding: 24px 20px;
+            }
+            .player-box {
+                border-radius: 12px;
+                border: 1px solid var(--border);
+            }
+            .info-card {
+                margin-top: 16px;
+                border-radius: 12px;
+                border: 1px solid var(--border);
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+                padding: 18px 22px;
+            }
+            .action-btns {
+                flex: none;
+            }
+            .btn {
+                flex: none;
+                padding: 10px 18px;
+            }
+        }
     </style>
 </head>
 <body>
 
-    <!-- Loading Screen -->
-    <div id="overlay">
-        <div class="spinner"></div>
-        <div id="loadMsg">Loading Stream...</div>
+    <!-- Top Navbar -->
+    <header class="navbar">
+        <div class="brand">MKS <span>SPORTS</span></div>
+        <div class="live-pill"><span class="live-dot"></span> LIVE</div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container" id="main-view">
+        <div class="player-box">
+            <!-- Loading Screen -->
+            <div id="overlay">
+                <div class="spinner"></div>
+                <div id="loadMsg">Loading Stream...</div>
+            </div>
+
+            <!-- Shaka Video Container -->
+            <div id="pc" data-shaka-player-container>
+                <video id="v" data-shaka-player autoplay playsinline></video>
+            </div>
+        </div>
+
+        <!-- Channel Info & Quick Actions -->
+        <div class="info-card">
+            <div class="ch-details">
+                <h1 id="ch-title">Connecting...</h1>
+                <p id="ch-sub">Tap video for quality &amp; fullscreen controls</p>
+            </div>
+            <div class="action-btns">
+                <button class="btn btn-red" onclick="location.reload()">🔄 Reload</button>
+                <button class="btn btn-dark" id="share-btn">📤 Share</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Empty State -->
+    <div id="empty-state">
+        <h2>No Stream Selected</h2>
+        <p>Invalid link ya channel list me nahi hai.</p>
     </div>
 
-    <!-- Notifications -->
+    <!-- Toast Notifications -->
     <div id="status"></div>
-
-    <!-- Empty State (If someone visits main site without ID) -->
-    <div id="empty-state">No Stream Selected or Invalid Link</div>
-
-    <!-- Video Player View (No Back Button) -->
-    <div id="pc">
-        <video id="v" autoplay></video>
-    </div>
 
 <script>
 (function(){
@@ -55,27 +316,45 @@
 
 var API = "https://sonujson-v7.pages.dev/Data/sports.json";
 
-var $overlay = document.getElementById("overlay");
-var $loadMsg = document.getElementById("loadMsg");
-var $status  = document.getElementById("status");
-var $pc      = document.getElementById("pc");
-var $vid     = document.getElementById("v");
-var $empty   = document.getElementById("empty-state");
-var _stTmr   = null;
+var $overlay  = document.getElementById("overlay");
+var $loadMsg  = document.getElementById("loadMsg");
+var $status   = document.getElementById("status");
+var $pc       = document.getElementById("pc");
+var $vid      = document.getElementById("v");
+var $mainView = document.getElementById("main-view");
+var $empty    = document.getElementById("empty-state");
+var $chTitle  = document.getElementById("ch-title");
+var $chSub    = document.getElementById("ch-sub");
+var _stTmr    = null;
 
 // UI Helper Functions
 function toast(msg, type, dur){
-  $status.innerHTML = msg;
+  $status.textContent = msg;
   $status.className = "show " + (type || "ok");
   if(_stTmr) clearTimeout(_stTmr);
   if(dur !== 0){
-    _stTmr = setTimeout(function(){ $status.className = ""; }, dur || 4000);
+    _stTmr = setTimeout(function(){ $status.className = ""; }, dur || 3500);
   }
 }
 function setMsg(m) { if($loadMsg) $loadMsg.textContent = m; }
 function hideOverlay() { if($overlay) $overlay.style.display = "none"; }
 function getChId() { return new URLSearchParams(location.search).get("id") || ""; }
-function showEmptyState() { hideOverlay(); $empty.style.display = "block"; }
+function showEmptyState() {
+  hideOverlay();
+  $mainView.style.display = "none";
+  $empty.style.display = "block";
+}
+
+// Share Button
+document.getElementById("share-btn").addEventListener("click", function() {
+  if (navigator.share) {
+    navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+  } else {
+    navigator.clipboard.writeText(window.location.href).then(function() {
+      toast("Link Copied!", "ok", 2500);
+    });
+  }
+});
 
 // Cookie Handlers
 function rawCookie(c){
@@ -104,96 +383,115 @@ function buildClearKeys(ch){
       if(pair) out[pair.kid] = pair.key;
     });
   } else if (ch.key_id && ch.key) {
-      var single = normalizeKidKey(ch.key_id, ch.key);
-      if(single) out[single.kid] = single.key;
+    var single = normalizeKidKey(ch.key_id, ch.key);
+    if(single) out[single.kid] = single.key;
   }
   return out;
 }
 
 // Fetch JSON API
 async function loadData(){
-  try {
-      var r = await fetch(API, {cache:"no-store"});
-      var d = await r.json();
-      return Array.isArray(d) ? d : (d.channels || []);
-  } catch (error) {
-      throw error;
-  }
+  var r = await fetch(API, {cache:"no-store"});
+  var d = await r.json();
+  return Array.isArray(d) ? d : (d.channels || []);
 }
 
 // Initialize Shaka Player
 async function initPlayer(ch) {
+  $chTitle.textContent = ch.name || "Live Channel";
+  document.title = (ch.name || "Live") + " - MKS Sports";
+
+  shaka.polyfill.installAll();
+  if (!shaka.Player.isBrowserSupported()) {
     hideOverlay();
-    $pc.style.display = "block";
-    
-    shaka.polyfill.installAll();
-    if (!shaka.Player.isBrowserSupported()) {
-        toast("Browser not supported!", "err", 0);
-        return;
-    }
+    toast("Browser not supported!", "err", 0);
+    return;
+  }
 
-    var player = new shaka.Player($vid);
-    var ui = new shaka.ui.Overlay(player, $pc, $vid);
-    
-    // Set DRM Keys
-    var keys = buildClearKeys(ch);
-    if(Object.keys(keys).length > 0){
-        player.configure({ drm: { clearKeys: keys } });
-    }
+  $pc.style.display = "block";
+  var player = new shaka.Player($vid);
+  var ui = new shaka.ui.Overlay(player, $pc, $vid);
 
-    // Cookie Bypass Logic
-    player.getNetworkingEngine().registerRequestFilter(function(type, request) {
-        if (type === shaka.net.NetworkingEngine.RequestType.MANIFEST || 
-            type === shaka.net.NetworkingEngine.RequestType.SEGMENT) {
-            if(ch.cookie) {
-                request.uris = request.uris.map(uri => withCookie(uri, rawCookie(ch.cookie)));
-            }
-        }
+  // Clean Mobile + Laptop Friendly Shaka Controls
+  ui.configure({
+    controlPanelElements: [
+      'play_pause', 'mute', 'volume', 'time_and_duration',
+      'spacer', 'quality', 'fullscreen', 'overflow_menu'
+    ],
+    overflowMenuButtons: ['quality', 'captions', 'playback_rate', 'picture_in_picture'],
+    addSeekBar: true
+  });
+
+  // Set DRM Keys
+  var keys = buildClearKeys(ch);
+  if(Object.keys(keys).length > 0){
+    player.configure({ drm: { clearKeys: keys } });
+  }
+
+  // Cookie Bypass Logic
+  player.getNetworkingEngine().registerRequestFilter(function(type, request) {
+    if (type === shaka.net.NetworkingEngine.RequestType.MANIFEST ||
+        type === shaka.net.NetworkingEngine.RequestType.SEGMENT) {
+      if(ch.cookie) {
+        request.uris = request.uris.map(function(uri){
+          return withCookie(uri, rawCookie(ch.cookie));
+        });
+      }
+    }
+  });
+
+  try {
+    setMsg("Starting stream...");
+    await player.load(ch.stream_url);
+    hideOverlay();
+    $vid.play().catch(function(){
+      toast("Tap Play button to start", "ok", 3000);
     });
-
+  } catch(e) {
+    console.warn("Direct load failed, trying with Proxy...", e);
     try {
-        toast("Loading Stream...", "ok", 3000);
-        await player.load(ch.stream_url);
-        $vid.play();
-    } catch(e) {
-        console.warn("Direct load failed, trying with Proxy...", e);
-        try {
-            toast("Retrying via Proxy...", "ok", 3000);
-            var proxyUrl = 'https://corsproxy.io/?' + encodeURIComponent(ch.stream_url);
-            await player.load(proxyUrl);
-            $vid.play();
-        } catch(proxyError) {
-            console.error("Playback failed:", proxyError);
-            toast("Playback Error", "err", 0);
-        }
+      setMsg("Retrying via Proxy...");
+      var proxyUrl = 'https://corsproxy.io/?' + encodeURIComponent(ch.stream_url);
+      await player.load(proxyUrl);
+      hideOverlay();
+      $vid.play().catch(function(){
+        toast("Tap Play button to start", "ok", 3000);
+      });
+    } catch(proxyError) {
+      console.error("Playback failed:", proxyError);
+      hideOverlay();
+      $chSub.textContent = "Stream load nahi ho paya. Reload try karein.";
+      toast("Playback Error", "err", 0);
     }
+  }
 }
 
 // Start Application
 async function start(){
-    try {
-        var id = getChId();
-        
-        // Agar URL me ID nahi hai, toh JSON fetch hi mat karo, direct error dikha do
-        if(!id) {
-            showEmptyState();
-            return;
-        }
-
-        var channels = await loadData();
-        var ch = channels.find(c => (c.name === id || c.id === id));
-        
-        if(ch) {
-            initPlayer(ch);
-        } else {
-            showEmptyState();
-            toast("Invalid Channel Link", "err", 0);
-        }
-    } catch(e) {
-        console.error(e);
-        showEmptyState();
-        toast("System Error", "err", 0);
+  try {
+    var id = getChId();
+    if(!id) {
+      showEmptyState();
+      return;
     }
+
+    var channels = await loadData();
+    var decodedId = decodeURIComponent(id);
+    var ch = channels.find(function(c, idx){
+      return c.name === id || c.name === decodedId || String(c.id) === id || String(idx) === id;
+    });
+
+    if(ch) {
+      initPlayer(ch);
+    } else {
+      showEmptyState();
+      toast("Invalid Channel Link", "err", 0);
+    }
+  } catch(e) {
+    console.error(e);
+    showEmptyState();
+    toast("System Error", "err", 0);
+  }
 }
 
 document.addEventListener('DOMContentLoaded', start);
