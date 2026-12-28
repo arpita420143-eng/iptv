@@ -3448,6 +3448,586 @@
         ]
     },
     {
+        "name": "Star Sports 2 Telugu",
+        "id": "2852",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=7881df272b3f73de646a9d1d2bd124d3735aa301ed500cff7276c95c9add905c",
+        "logo": "https://img.media.jio.com/tvpimages/63/39/304029_1759237887443_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "e85ffc940cfc5c5790a24b714acef1cd",
+                "key": "fda416daac7608bfd608ab4c5b724a84"
+            },
+            {
+                "keyId": "5387c6a9f68a5cecbe1238194db9a82a",
+                "key": "14345a3dab1d1bf5e64570b5aa377883"
+            },
+            {
+                "keyId": "a83960ba4fc854e88c3bcd7f16f08f27",
+                "key": "56218453c4619b01c1a0913779234faf"
+            },
+            {
+                "keyId": "a64b68eea65c5881a0fc5742bd389806",
+                "key": "9b446fde7106eb1b7821c5cf251df932"
+            },
+            {
+                "keyId": "4d3a6feedae059fb8f92f5bcba25128d",
+                "key": "46c14f188789753b7befc2707829cb6a"
+            }
+        ]
+    },
+    {
+        "name": "Lancs TV HD",
+        "id": "3011",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Lancs_TV_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Lancs_TV_HD_BTS/WDVLive/*~hmac=f54ca2d8e7cd76ced3ba81a73eeb19828ed1742cf022ebfa0ca117b2f9b69770",
+        "logo": "https://img.media.jio.com/imagespublic/34/8/301665_1710525756633_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "26cd49132bde5efcb1a16b71c745c0d4",
+                "key": "6ff0767d8d6cec026604285a7921fa5b"
+            },
+            {
+                "keyId": "fa1e90e5e17955a2b79b417630f59f47",
+                "key": "8af7bfd3630dac08d0de620f7370bbdc"
+            },
+            {
+                "keyId": "6ba14d6295705368ab2f74961e147b91",
+                "key": "51a6f905381df912c64b946ad2648055"
+            },
+            {
+                "keyId": "407b9b4dda5f5d8a988d85b652b830e7",
+                "key": "64013d2ef9cbb7932df268ab9ff85ed1"
+            },
+            {
+                "keyId": "145c71765de25b58b411374e21da97b5",
+                "key": "d11645af12f3e6aab59e86a6d8ca844b"
+            }
+        ]
+    },
+    {
+        "name": "Star Gold Romance",
+        "id": "3097",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Romance_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Gold_Romance_BTS/WDVLive/*~hmac=88376764c959c75a4656b0c8819a79f211c12ad7186cdd2ec5b8cce226263fc1",
+        "logo": "https://img.media.jio.com/tvpimages/26/56/302103_1753186906147_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "8c78072ee848511882ad863d43a6c4fe",
+                "key": "264037ff801602e3dcfe927bcef8c90a"
+            },
+            {
+                "keyId": "d670b6369f7c5b92919baf16f2e82ac8",
+                "key": "c26ca1eb6195beb190901d8b1a5e2731"
+            },
+            {
+                "keyId": "62b3554475e05dadbcca01c092f3bcdf",
+                "key": "c4d7c813a30b4657dcca9d8a658c1345"
+            },
+            {
+                "keyId": "5c2d28e3b667527aa0588bcc612c894b",
+                "key": "3e82eef9b5d5c5d2b9b1479918c552ef"
+            },
+            {
+                "keyId": "e02f67a6cff2511b94eb9b5caa74427d",
+                "key": "4d3c9eeaef4389daa561204bf8b94810"
+            }
+        ]
+    },
+    {
+        "name": "Star Gold 2 HD",
+        "id": "3096",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=af3f4ffe3a92f593f1d7641a670b2ffd3f09a88312f3b3fcb195d0735ef4df0b",
+        "logo": "https://img.media.jio.com/tvpimages/73/72/302104_1753204022099_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "89ef6ed31dc95fe6a93d419c9e1ec170",
+                "key": "f4febdd6a9e606a5886af20233491466"
+            },
+            {
+                "keyId": "c36a6e569233553aba59769f4836fdc5",
+                "key": "8dc7e83aebd6aaa7cd024d273ec04354"
+            },
+            {
+                "keyId": "40f43a4517f8546a920c02b41da475f9",
+                "key": "74bef3786bf0cd52f5953de55fd73ecc"
+            },
+            {
+                "keyId": "2ac1945910ad5236962147f22f1a6a97",
+                "key": "953279bc4dfa0aa40decf919ca388568"
+            },
+            {
+                "keyId": "43155c2950d55de094d215bc4b1bbee5",
+                "key": "aeb7b0f26f5d97a185f1ddf4de7258b2"
+            }
+        ]
+    },
+    {
+        "name": "Penta TV",
+        "id": "3204",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Penta_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Penta_TV_BTS/WDVLive/*~hmac=0cf8020c3a4ef17bde192df05bb8f145b77b56b1998bf09c220a8ea25fa87aee",
+        "logo": "https://img.media.jio.com/tvpimages/55/55/301903_1733472789938_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "717d50587c8b5c6dacb12addce671868",
+                "key": "d7acf487124dd7cb142902f0d490df8a"
+            },
+            {
+                "keyId": "6b4082209278585aa6fa5f2cde5b12bb",
+                "key": "7f191e5a40d9160ebce870ee99ebf03b"
+            },
+            {
+                "keyId": "c9208628125c5b33b6d7966cfc61cec3",
+                "key": "7d46baeb34acaed55b503d91bcc238b5"
+            },
+            {
+                "keyId": "750045b2b62e537abcb89cc503ea104a",
+                "key": "4879cadf2499a0f053f2449ee77b547a"
+            },
+            {
+                "keyId": "211c05f6d2f455c187d165f9c3f86ddc",
+                "key": "9910a81179014c0074c7eca3ba63e491"
+            }
+        ]
+    },
+    {
+        "name": "Star Sports 2 Tamil HD",
+        "id": "3273",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=b62350fb263d9c3953e52fd6afa6d3c6c0e4f653a4198d008cdcd209cb8cfd33",
+        "logo": "https://img.media.jio.com/tvpimages/50/43/302120_1753202206969_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "bd9dfd385dbc56a99a048f88d3828571",
+                "key": "eecf613dad0b8250ffaddc7ba86be68b"
+            },
+            {
+                "keyId": "75ed4a2f9c96531fbdc16458ec75e24d",
+                "key": "d61e00cf48a772526e85dccbdfc166ae"
+            },
+            {
+                "keyId": "6c41267ed8725915bee0695dd5e76d40",
+                "key": "4e2ba836b17c916e7368b30453987f2f"
+            },
+            {
+                "keyId": "a2e868d50d315372a0e7375ee90375d1",
+                "key": "0d885213a727867407ca23037e6ffe53"
+            },
+            {
+                "keyId": "92cfd893ab8551d59a773afce91fc790",
+                "key": "906e0d6c4accf6bdaad9a6167f8ae53a"
+            }
+        ]
+    },
+    {
+        "name": "Star Movies Select",
+        "id": "3276",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_Select_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=0c45eb65491e2eb6a394d7a730f301a6656b9cbe98c3af1615681feae9127b73",
+        "logo": "https://img.media.jio.com/tvpimages/73/98/302106_1753204270093_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "2b7d642f9131595d91c70feb015e185e",
+                "key": "4ad82d6840af4127076475428f7a946a"
+            },
+            {
+                "keyId": "e686634e3b0559e1b16e9b20984acb4a",
+                "key": "b3a25d429f39832d3ab5ec4202bf21ee"
+            },
+            {
+                "keyId": "782231e47ec45bf1b8e92378c521218d",
+                "key": "7b76189e6a1ea691490f5443cdf8b2b6"
+            },
+            {
+                "keyId": "0dcdf6830c455a82aa70d3d23a03fd2d",
+                "key": "5006019c5cfda5ae1d338bf681e1e38f"
+            },
+            {
+                "keyId": "917cb01d6ea8552ea0cbee12f97d934f",
+                "key": "ecb9aece4b442a6506674332238fbaff"
+            }
+        ]
+    },
+    {
+        "name": "Star Sports 1 Tamil HD",
+        "id": "3277",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=6dd56bc110b9250c88f2a3e461a3674dc546e50acbfa492e11ab2cca3673ab31",
+        "logo": "https://img.media.jio.com/tvpimages/19/19/302122_1753202506698_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "1e9099af7f025ad6b3fd363bb2db8faf",
+                "key": "c45a762695c40f6675b8b56ac50e97a5"
+            },
+            {
+                "keyId": "8d89858c927e55a2b03faaa98fca9eb2",
+                "key": "f74858f329157adebdbc5556d0417f47"
+            },
+            {
+                "keyId": "1e6246cad111577f90bd2082378b7ed2",
+                "key": "976e4e4f92d10b8d1702559a9babb5e0"
+            },
+            {
+                "keyId": "2487a38f900d5fe1ba98eed635d96c6e",
+                "key": "58e2099b555b7ea59dee0b957b694cea"
+            },
+            {
+                "keyId": "439d31fa05525a99b856e852d035023b",
+                "key": "83728b98188b1fa8bf69509e1796fb27"
+            }
+        ]
+    },
+    {
+        "name": "Star Sports 2 Telugu HD",
+        "id": "3274",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=0c04ef855b2e3a4f5cfbcd0d361cdc0bf05cf336e0797e07163f9887156e6a94",
+        "logo": "https://img.media.jio.com/tvpimages/84/67/302121_1753185947631_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "5515e7889d225404939f53765feba2ea",
+                "key": "56fa91e2ee09e5a989c630cb3b2df13d"
+            },
+            {
+                "keyId": "22da87a3906750e78c0e770cc4b88c7e",
+                "key": "d25db631bbcdb027d9a3fdddf5ddeba8"
+            },
+            {
+                "keyId": "86180ee8e6b05175adddc5eb66b01faf",
+                "key": "eaaf6aec5ea8cedeb6d248f2e96d6b93"
+            },
+            {
+                "keyId": "7635f19465ac599197cdf889d9ad9739",
+                "key": "068980c25dd4fe33631fe07a35c1289f"
+            },
+            {
+                "keyId": "01fc3874f21058dcbf8204f07616ce81",
+                "key": "8ba560fb1fcdfeaddfc254965e3a42f6"
+            }
+        ]
+    },
+    {
+        "name": "OM TV",
+        "id": "3279",
+        "category": "Devotional",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/OM_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/OM_TV_BTS/WDVLive/*~hmac=c2b868596477f1a2843157cb320d81da47278e508a377913eeec517f370ced96",
+        "logo": "https://img.media.jio.com/tvpimages/80/33/302059_1753185673332_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "a195a68a78b256d78284ce38d766b94b",
+                "key": "3715d34aa9db6bd656b4fa2ce2d04931"
+            },
+            {
+                "keyId": "b5ced55a46735e69b4693c44c2521a61",
+                "key": "3f73ea4bbd39aa20fb8ba53a4eeced60"
+            },
+            {
+                "keyId": "3b82181a40ca5f70adb392e54de8d558",
+                "key": "fd0b502b5daad3c260ed53a79332c807"
+            },
+            {
+                "keyId": "0222eeb4ae1f50f0bc1f8ecfcb4a30e1",
+                "key": "d8942f000a111e2d923dad0b8a47c34a"
+            },
+            {
+                "keyId": "df0482eaedca5a9abcaff4a3dae2587d",
+                "key": "3a8b4a56f079df15e1b1c9b3a7465db9"
+            }
+        ]
+    },
+    {
+        "name": "Star Sports 1 Telugu HD",
+        "id": "3278",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=181f40d94483f484537fe0ba895e7417654379c39999cb2f4248cf621eab4589",
+        "logo": "https://img.media.jio.com/tvpimages/19/57/302123_1753189675445_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "a56a509011675303900ead16165ba38f",
+                "key": "c4c4c7aec0ff4a3fa0c6d8cb1ae56c30"
+            },
+            {
+                "keyId": "45bfaa5f2e8c5723a8da41a5c9cd38c1",
+                "key": "672fa31cd32888671db2daf259479d49"
+            },
+            {
+                "keyId": "2130ba84a11d58cb8cf1fae897c241cf",
+                "key": "f812838e18377db5fe72277934548d83"
+            },
+            {
+                "keyId": "c7ecbd81d476502b9f25e08bfa07b842",
+                "key": "52e369879fd23e08a6158c8c1224c4dd"
+            },
+            {
+                "keyId": "a2bcadea362c563d9a9f68dfb2557087",
+                "key": "5f4370e02e5eea8c9771d36a27a14afb"
+            }
+        ]
+    },
+    {
+        "name": "Red Bull TV",
+        "id": "2779",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Red_Bull_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Red_Bull_TV_BTS/WDVLive/*~hmac=e00f0e4d88d40e8942127a19fef5cb678f5b7662799fde625139b067fcf5ba60",
+        "logo": "https://img.media.jio.com/imagespublic/5/33/301505_1690829108752_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "3f033b9c79e450988b62a0c67895ad5e",
+                "key": "7b3488f5f9382799ad0d7c72e82f2d2f"
+            },
+            {
+                "keyId": "a8cd63742c265618bce041f5f9fe5111",
+                "key": "ed24beb2c8b0cc98b82f25e9a04b38eb"
+            },
+            {
+                "keyId": "b1674165bbc7565bb076cbe6b87be5b8",
+                "key": "27f064288e126a0228ca46974148c23b"
+            },
+            {
+                "keyId": "cb08f58b84c75a2c998f01627d06ddfd",
+                "key": "16ee7d01803e6b4c90924181d11075f3"
+            },
+            {
+                "keyId": "cb5b9a0d46d55c08b8b8fdcdb6015c4f",
+                "key": "3a426729dba4993866f4efe7822f0950"
+            }
+        ]
+    },
+    {
+        "name": "Cartoon Network HD+",
+        "id": "3436",
+        "category": "Kids",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/CNHDHindi_BTS/WDVLive/index.mpd?__hdnea__=st=1796556919~exp=1796578519~acl=/bpk-tv/CNHDHindi_BTS/WDVLive/*~hmac=1341dacb72d36868b2e1ec07200fa3c9ef77b2c626ade4ee0c3805cd08ae3ab2",
+        "logo": "https://img.media.jio.com/tvpimages/7/75/304059_1764844897116_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "77f1f0309bb95b28b1d5f555d9773957",
+                "key": "4506d3c672bb15523acc6c9a90cd7182"
+            },
+            {
+                "keyId": "50a88577073d5fc18189128d3a2e79cb",
+                "key": "30904b241e0eb6ec6a52d69c7c172748"
+            },
+            {
+                "keyId": "f729f7a5aa445aab9f8f8f28ae2e2e25",
+                "key": "8c602b3905a5aa937cfdbd13392eba4c"
+            },
+            {
+                "keyId": "c467957a1ea75d30812afe9fbe2303ec",
+                "key": "db0f355b43f2b258117cddea13f9ae9a"
+            },
+            {
+                "keyId": "867bafd52784556c89a9c53b7f8d0443",
+                "key": "2af4937adbd4828b2fc1838791739ce8"
+            }
+        ]
+    },
+    {
+        "name": "Discovery HD",
+        "id": "3444",
+        "category": "Infotainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DiscoveryHDHin_BTS/WDVLive/index.mpd?__hdnea__=st=1796556919~exp=1796578519~acl=/bpk-tv/DiscoveryHDHin_BTS/WDVLive/*~hmac=a183292188f818a15f8c613c8adb739f84ff0773257d08ec0aea24ec599f15a9",
+        "logo": "https://img.media.jio.com/tvpimages/67/36/304072_1765355350270_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "815deadfe83c5086aa53604072de88d0",
+                "key": "45a09c05cda1acff713d379b07abff1a"
+            },
+            {
+                "keyId": "a7913c653f73528293fa03ad952a5f10",
+                "key": "2f3af9de15e0cfc0f4279c2111bf5a04"
+            },
+            {
+                "keyId": "4fb4392888535a39944e9a6882245e8f",
+                "key": "3b7f8d228abdbb0f784ff2a866b24c49"
+            },
+            {
+                "keyId": "78b186de82c859a1bc14fe8e68d85c41",
+                "key": "a1913cb64f0b3680ece508a2d54ea8da"
+            },
+            {
+                "keyId": "8f71c371a19651dd8c29aa3799896a9c",
+                "key": "7470d25aa693b8ab29e5d4e012c654d0"
+            }
+        ]
+    },
+    {
+        "name": "Animal Planet HD",
+        "id": "3451",
+        "category": "Infotainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AnimalPlanetHDHin_BTS/WDVLive/index.mpd?__hdnea__=st=1796556919~exp=1796578519~acl=/bpk-tv/AnimalPlanetHDHin_BTS/WDVLive/*~hmac=d547c62500fa1a4b208a967319b74132cdb29fab6b92e199e2c1c78fed2e5d73",
+        "logo": "https://img.media.jio.com/tvpimages/26/73/304073_1765355358718_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "2531fe2b48955aee896294e145769ab1",
+                "key": "e3cad94094b91b29d49d924ef2d3a2aa"
+            },
+            {
+                "keyId": "778460d837a85487abbdd42f23842530",
+                "key": "08e7423c913c382e566579d30d2c08e9"
+            },
+            {
+                "keyId": "892e868154d453018c6df4479cd61a09",
+                "key": "ffb57e85b840c8c9224cfcfd93b3bd5b"
+            },
+            {
+                "keyId": "aa140c58ac415ccd9efdac3f0947ad67",
+                "key": "c06741164dc3c06af47a8d06a8b309dc"
+            },
+            {
+                "keyId": "a46d659a15fe5c71945f56ac2b35b342",
+                "key": "04167d043ce9098d54c56f8593eb9779"
+            }
+        ]
+    },
+    {
+        "name": "Discovery Science",
+        "id": "3453",
+        "category": "Infotainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DiscoveryScienceHin_BTS/WDVLive/index.mpd?__hdnea__=st=1796556919~exp=1796578519~acl=/bpk-tv/DiscoveryScienceHin_BTS/WDVLive/*~hmac=ca18f6f73581809e79aef5be070fc6339a79be3c110df4436c05ab1cd2865a29",
+        "logo": "https://img.media.jio.com/tvpimages/60/63/304070_1765355334667_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "e42a0bcd198c5befa753937eaf745ea1",
+                "key": "09b2aeedbbac89368e2624cc151adf01"
+            },
+            {
+                "keyId": "f644ed76860c57dd9d271d8896790e24",
+                "key": "c3941e16c4a5a7406544c80c44e5cb28"
+            },
+            {
+                "keyId": "4f71575031615eeebb7ca9986a4c50e8",
+                "key": "1e6d28e1aebb9cef464d9ed96b40a071"
+            },
+            {
+                "keyId": "29fc6569f9255193b3e6db25f5a66bd9",
+                "key": "1c310f6341515628ee7aa897ab21c407"
+            },
+            {
+                "keyId": "4eb222f1ff365f2a96bfe024d2f9551a",
+                "key": "5fe1f03cb862da8e42c898c7e15e7bf3"
+            }
+        ]
+    },
+    {
+        "name": "Sony Sports Ten 4 Tamil",
+        "id": "3514",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen4TamSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1796556921~exp=1796578521~acl=/bpk-tv/SonySportsTen4TamSTB_BTS/WDVLive/*~hmac=1a912149bccadb60618f82dd196251dce3f673f0a009e697369c1dc6444c41ea",
+        "logo": "https://img.media.jio.com/tvpimages/21/10/304240_1787558465564_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "60f0e00fc1eb501d8f4e155572f5467f",
+                "key": "5e7ff1b9064a1837363ec691e35443db"
+            },
+            {
+                "keyId": "42356836f8245f92bcdd44cff7208b27",
+                "key": "62b4e4f4ce5e4b6bc2ea1ffcc3949267"
+            },
+            {
+                "keyId": "e4fa9a394a915031910e1bc4dfbf9964",
+                "key": "b1a8b4d229408cbbd94631e203a1719f"
+            },
+            {
+                "keyId": "339855badd315df0b8a89eea0757ee9f",
+                "key": "957d74aa8c9801856f05515e3216a811"
+            },
+            {
+                "keyId": "f117d12214e1579da8a90a3803958e12",
+                "key": "cfdb48f1dde060361517f05dcfc87bfe"
+            }
+        ]
+    },
+    {
+        "name": "UIPM Pentathlon World Cup",
+        "id": "3530",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/UIPMPentathlonWC_BTS/WDVLive/index.mpd?__hdnea__=st=1796556920~exp=1796578520~acl=/bpk-tv/UIPMPentathlonWC_BTS/WDVLive/*~hmac=ef0775475c9aec90077278a98bcdd2621a10d95d20411f3f5da6adf59e804331",
+        "logo": "https://img.media.jio.com/tvpimages/48/86/304146_1775801863594_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "e4dde18630ec5817b7a34dffe1bc21fa",
+                "key": "e98825e8bd65aa67e92d53e575a57296"
+            },
+            {
+                "keyId": "3ce8db35f8f65cc29c1b351f41a1b047",
+                "key": "5b0295ab2620626b4f84791b18e15992"
+            },
+            {
+                "keyId": "88c825af7f3b52ba925e62902b4d7838",
+                "key": "54d1a9214fdddbf28dfdd522ba2eb1fc"
+            },
+            {
+                "keyId": "97ce66a76d93571484b5d0847b9129b3",
+                "key": "0f317fc18cb993d11e0e496de65b0efe"
+            },
+            {
+                "keyId": "2527498a06025646829f642d6be9c1ee",
+                "key": "983a174edd12fa371dc8d4f0dfbfa4c9"
+            }
+        ]
+    },
+    {
+        "name": "FIA TCR World Tour",
+        "id": "3546",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/FIATCRWorldTour_BTS/WDVLive/index.mpd?__hdnea__=st=1796556921~exp=1796578521~acl=/bpk-tv/FIATCRWorldTour_BTS/WDVLive/*~hmac=e53ee5378ec6bb189d9458c4e3adb9549b9101feca6aaf631b843aee31683ec3",
+        "logo": "https://img.media.jio.com/tvpimages/17/81/304182_1778308740711_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "4cd343daf3a25e35a2695aaf66adae57",
+                "key": "f11e0bbb1b4d813aaf0597e4aebc4e05"
+            },
+            {
+                "keyId": "fed86b844ae25165acc3b8e3134eb367",
+                "key": "4babfbdc982676779c67cfe0fcf8751b"
+            },
+            {
+                "keyId": "f52d6dc993aa5d4888185575421bef62",
+                "key": "be8b98c180697377b684c1af834a5c63"
+            },
+            {
+                "keyId": "d5d37f9f92015ec18a38239f38fde12d",
+                "key": "c71667c04fe20ee2beeb64514402127a"
+            },
+            {
+                "keyId": "fb1e5934734350bb841a0eb679faa18b",
+                "key": "d6bfafc967b190e719c365923ffd6abe"
+            }
+        ]
+    },
+    {
+        "name": "Sony Sports Ten 4 Kannada",
+        "id": "3585",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonyTen4Kan_BTS/WDVLive/index.mpd?__hdnea__=st=1796556921~exp=1796578521~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=0eccffbda1942db5157991360b6071fa93c0705177f92184e1bcf0e3bd8a1364",
+        "logo": "https://img.media.jio.com/tvpimages/88/41/304241_1787558888185_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "89f718cf6798592ba7959774a180083d",
+                "key": "5a9df03a9d5d265bb84c5dbe209379de"
+            },
+            {
+                "keyId": "5056e88c726656f6bab25d3a9d39fcc6",
+                "key": "45450b6cda48888d195bbe82fdcdc3de"
+            },
+            {
+                "keyId": "2a6f882e5a6950a290b3f4abecda9b99",
+                "key": "f611a2f1ab3b2f9ba20d5b28e2f307c7"
+            },
+            {
+                "keyId": "dc27e6d7d5165fb09916a0abfc9f0fd5",
+                "key": "eb615521eb94823b9660063e5d1a32a1"
+            },
+            {
+                "keyId": "29fbce3c6dcb5b2abd0b4f08a73b30e4",
+                "key": "aef80830a031da5a4b584663bb8d3b1a"
+            }
+        ]
+    },
+    {
         "name": "Star Plus HD",
         "id": "1132",
         "category": "Entertainment",
