@@ -3651,6 +3651,34 @@
         ]
     },
     {
+    "name": "Star Sports 3",
+    "id": "1389",
+    "category": "Sports",
+    "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=20806372f7181f13bb8ce3f34b155cdd330c7fceb1c9715b0977febc19826fb7",
+    "logo": "https://img.media.jio.com/tvpimages/78/2/302117_1753186009563_l_medium.jpg",
+    "keys": [
+      {"keyId": "2904732c8fb55ebeaa0f59316916997e", "key": "f69101b71872dcfb2cd1987d3773c0f4"},
+      {"keyId": "2f040ce640ee57978b0bcbb975af00a4", "key": "88c56371262c1bbe843c174720bbdeb0"},
+      {"keyId": "6fbf6696ff3051768337a34da0e66eb8", "key": "cae19d171fb1015a89342e5185f8cc7b"},
+      {"keyId": "c19b6cfea03150bea01a255345e5d706", "key": "8ed757eda2b740285bcf9a8fd9263422"},
+      {"keyId": "82dc7db814ef5165a3d93102f40a5142", "key": "f767c4c59fbfeaf84754994a0ed5dc8b"}
+    ]
+  },
+    {
+    "name": "Star Sports Khel",
+    "id": "1998",
+    "category": "Sports",
+    "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsKhel_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=3bed6c8a5622771b232b3176ad4d77bc5ee6e9f8955669b92c3b540b43dbd445",
+    "logo": "https://img.media.jio.com/tvpimages/88/40/301246_1760689454012_l_medium.jpg",
+    "keys": [
+      {"keyId": "906cc35528ca58348e7fed58f8796687", "key": "3a1eaff9da6a0083567fb1ea1eaa21f5"},
+      {"keyId": "1dfe1c29b8f15ab3a158bb27eb5b8d3f", "key": "432ff00824d61ff1da1348cc53e0968c"},
+      {"keyId": "942646c32cde5325a7c33b137cf7d46e", "key": "ebb1edf4d1ca69738d8cf378a00ad35d"},
+      {"keyId": "2898824f2440509698d04f0109f1d285", "key": "58e2fbc4e5ae22f973c21c402340debc"},
+      {"keyId": "1eb81f72a86d56c3bdfe905c2e987d1d", "key": "4720e2ac970828d2befb2cf838d486fb"}
+    ]
+  },
+    {
         "name": "Star Sports 1 Tamil HD",
         "id": "3277",
         "category": "Sports",
