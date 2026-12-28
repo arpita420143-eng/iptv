@@ -90,8 +90,6 @@
 
 
 
-
-
         .channel-grid {
             display: grid; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 14px;
         }
@@ -207,12 +205,6 @@
 
 
 
-
-    
-
-
-
-
     <script>
         (function () {
             let allChannels = [];
@@ -245,8 +237,13 @@
 
             async function loadJSON() {
                 try {
-                    const res = await fetch('https://gikotv.amitbala1993.workers.dev/jstr4web.json', { cache: 'no-store' });
-                    const data = await res.json();
+                    const res = await fetch('./jstr4web.json', { cache: 'no-store' });
+                    if (!res.ok) throw new Error('HTTP ' + res.status);
+                    const text = await res.text();
+                    const cleanText = text.trim().startsWith('[') || text.trim().startsWith('{')
+                        ? text.trim()
+                        : '[' + text.trim() + ']';
+                    const data = JSON.parse(cleanText);
                     allChannels = Array.isArray(data) ? data : (data.channels || []);
                     extractCategories();
                     renderCategories();
@@ -255,7 +252,7 @@
                     detectUserCountry();
                 } catch (err) {
                     console.error(err);
-                    grid.innerHTML = `<div class="empty-box">Could not load channels. Please refresh.</div>`;
+                    grid.innerHTML = `<div class="empty-box">Could not load channels.<br><small>${err.message}</small></div>`;
                 }
             }
 
