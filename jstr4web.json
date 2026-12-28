@@ -29,6 +29,151 @@
         ]
     },
     {
+        "name": "Eurosport",
+        "id": "1294",
+        "category": "Sports",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Dsports_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Dsports_BTS/WDVLive/*~hmac=29d239772844708f94cc4e4fddab6af3de627c22449c1a398a976a04a9b77f23",
+        "logo": "https://img.media.jio.com/tvpimages/31/7/301589_1764577915153_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "389e35e8b5db5726bc56f83a9365c6ab",
+                "key": "0a6f766f37e7c3622a4860b3c15bbc9b"
+            },
+            {
+                "keyId": "6823d5fbee1857b9b5dac4e935efb6c3",
+                "key": "72e801119a9684d336727fd4d6c1ba22"
+            },
+            {
+                "keyId": "7f52f53d78805b2bb75b0f860095eb55",
+                "key": "52f2472cff2a62100bda7d59b9db736a"
+            },
+            {
+                "keyId": "7a610c65ec395eb5bd5014e6425575a9",
+                "key": "8baa043ee2857121deff3f82874e5209"
+            },
+            {
+                "keyId": "ea93cd3229e5595e9e115fce0dc576b7",
+                "key": "cb7d0cd8b134c1b15ad9eb4a6261d9c0"
+            }
+        ]
+    },
+    {
+        "name": "Nick HD+",
+        "id": "1226",
+        "category": "Kids",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Nick_HD_Plus_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Nick_HD_Plus_BTS/WDVLive/*~hmac=62443f5ef2eb0ed652d7a1ef9ace81376d6ee4bf1cc1ce7b6247843de532d295",
+        "logo": "https://img.media.jio.com/imagespublic/60/86/301550_1696234715611_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "922157172445546e9c39f3f51dba2ea3",
+                "key": "4e00f5b1297bd62b8e940aa5bf0dd2b4"
+            },
+            {
+                "keyId": "8a7ad2ea425f592aac4be5fa35a9d595",
+                "key": "277f7e3f1e5ff4ee51fd2616cd5cd697"
+            },
+            {
+                "keyId": "918a63d5049355d3a4660a2d4edabd42",
+                "key": "f55827b1b647fbe43b5f325d15e59ee3"
+            },
+            {
+                "keyId": "f560303e1cae5100b73e551686e77379",
+                "key": "16dd322e96795e737199dd85eea55617"
+            },
+            {
+                "keyId": "36fe63123b01547eb9ead6fbae45f3c2",
+                "key": "abf70e00574c69aa25055a7bacfbfcad"
+            }
+        ]
+    },
+    {
+        "name": "Disney International HD",
+        "id": "1375",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Disney_International_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Disney_International_HD_BTS/WDVLive/*~hmac=3bcd0e7b52f928469a7ebe0b76a545705ecdb64695925c0870105b512ce80945",
+        "logo": "https://img.media.jio.com/tvpimages/21/80/302088_1753191193123_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "e81d75df704f54b3b5f106a46c6b2521",
+                "key": "73ac1ac7421c047207f311296eedcae6"
+            },
+            {
+                "keyId": "00b360ae69365b97b2bc918a6f840bda",
+                "key": "8c9333fbcc4c2bf0792914f980b8375d"
+            },
+            {
+                "keyId": "000f16c2230354599c091c8bbcdedab6",
+                "key": "7f4302e1ede8d2906ce3589b41dd470b"
+            },
+            {
+                "keyId": "5277f479dfee52acacdcc8f67dc569c9",
+                "key": "19d9f43e59b518b866f88f3c1a0ebce4"
+            },
+            {
+                "keyId": "4db073406b755c82905d91867b0f6da1",
+                "key": "0046b53dd54d62ae229c98e321890ac6"
+            }
+        ]
+    },
+    {
+        "name": "Disney Junior",
+        "id": "1374",
+        "category": "Kids",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Disney_Junior_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Disney_Junior_BTS/WDVLive/*~hmac=c2cefacb6c3f8350da348effab3e21a132180a8f94352aab2b32341954b5c3d0",
+        "logo": "https://img.media.jio.com/tvpimages/42/95/302074_1749651921563_p.jpg",
+        "keys": [
+            {
+                "keyId": "faa9b3f665ed5688b50794f73f53784c",
+                "key": "5318653f9dc867143462674714dbd466"
+            },
+            {
+                "keyId": "fa80af0bb8dc5651bc0877aee69e3b1f",
+                "key": "8d6569ffee15d128974824b7e45c5ee7"
+            },
+            {
+                "keyId": "3b65902da22c51739c93ad7ab530cd25",
+                "key": "e9b20fa5d0cb0834feb4c204e93423dd"
+            },
+            {
+                "keyId": "92fb7b23f7cc5f958bb1a435d2757a96",
+                "key": "3a36f55ac86b6e8a86fa53c5bf2b0a87"
+            },
+            {
+                "keyId": "4df60e5fecda5c74a8f1e64681f5ae80",
+                "key": "7b114d808c811638952f2e3392a8788a"
+            }
+        ]
+    },
+    {
+        "name": "Disney",
+        "id": "1373",
+        "category": "Kids",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Disney_Channel_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Disney_Channel_BTS/WDVLive/*~hmac=972bec27e2d2e2f8b9a5b5802c63d706b5094975b84f16d99af67cac97ebbf8a",
+        "logo": "https://img.media.jio.com/tvpimages/1/35/302071_1753185242621_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "b9b687a7c29b51a397012e44db459008",
+                "key": "90e01b578e0fc3630f4aacfb9d4220e1"
+            },
+            {
+                "keyId": "8dfc8dae041853e2ba021f0c4f014dc8",
+                "key": "e1a8c6087493ea0045297d1a4177984c"
+            },
+            {
+                "keyId": "3c78887036795a119afaab68e94818d5",
+                "key": "d8f94f0f7d26f50348e0b04ed2d01088"
+            },
+            {
+                "keyId": "a5cf424e1c4259be9f2e336797d4cd91",
+                "key": "bcdb2801f5d0d0293e0700d0dfe3c8fc"
+            },
+            {
+                "keyId": "bb388508e8115e99a9d47adc9ff75a05",
+                "key": "a1f994be722f62762ae54b31e54e9aa0"
+            }
+        ]
+    },
+    {
         "name": "History TV18 HD",
         "id": "146",
         "category": "Infotainment",
@@ -212,6 +357,383 @@
         ]
     },
     {
+        "name": "Hungama TV",
+        "id": "1391",
+        "category": "Kids",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Hungama_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Hungama_BTS/WDVLive/*~hmac=12ea2a51e53f7e79e567c06cef24a75b3e172e234f4834119f634c621baa33da",
+        "logo": "https://img.media.jio.com/tvpimages/86/46/302072_1753187422003_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "f1da7b6a6f59593c834b971461aa0eb9",
+                "key": "4313619138bbf79b92234e81cbdb323f"
+            },
+            {
+                "keyId": "0c3c8497ed525ed898b59a59a91bc882",
+                "key": "1a5a0bab9563df7efce66756d4adc2f2"
+            },
+            {
+                "keyId": "49f46ad1b8a05ccdba6583cb562a5eac",
+                "key": "4c3eaa2a5947038a0e6d1714760b3f4b"
+            },
+            {
+                "keyId": "c8883724857d5da4b4e004a6eafc26ab",
+                "key": "beaa64b0c89dc4daacc59c021d045ce9"
+            },
+            {
+                "keyId": "a0a9e8b52e6c54e79ad9b828fe197bfd",
+                "key": "23be7413f650ba3bb1acc07ca71bbf8f"
+            }
+        ]
+    },
+    {
+        "name": "Super Hungama",
+        "id": "1392",
+        "category": "Kids",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Super_Hungama_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Super_Hungama_BTS/WDVLive/*~hmac=f1a019f26c609f695c2ad5098947977fe9ef6c573f90573e46d8bfbd1dd1ca6a",
+        "logo": "https://img.media.jio.com/tvpimages/49/37/302079_1753198864150_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "35d9b95ff81e53a79158d6df3955ef06",
+                "key": "c4fad495143181ffb807c4d8029a77d1"
+            },
+            {
+                "keyId": "ee7af8d657de578db2726201c69377b0",
+                "key": "89b5479ed25236142381eb5263758edf"
+            },
+            {
+                "keyId": "1122999e0b2d54878311d8f061800b5e",
+                "key": "4b1be27715cdfff259ba2e61306bf8b0"
+            },
+            {
+                "keyId": "9f234493725a521da11653543220a5d8",
+                "key": "7e3602612968c4f638767ef31af32c0c"
+            },
+            {
+                "keyId": "ec6744e821e35c17845d9fb208dd6286",
+                "key": "cdee3fdfeedcf51c53e3d84120158151"
+            }
+        ]
+    },
+    {
+        "name": "National Geographic",
+        "id": "1406",
+        "category": "Infotainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/National_Geographic_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/National_Geographic_BTS/WDVLive/*~hmac=81fb9f3b9c5971b70a03f91cb81738d182ba7e20982f09e4ff24fc65de6304d3",
+        "logo": "https://img.media.jio.com/tvpimages/18/25/302075_1753187775176_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "bf460ad56d865e218ce5d60fd6be1a4d",
+                "key": "8ea4669d1acf9f31346983163d5f77f6"
+            },
+            {
+                "keyId": "1a03bab0536157ec9f6c1da37ab09e45",
+                "key": "f146c3d2f14d42ac2259b8966d75281e"
+            },
+            {
+                "keyId": "b10dc7f869b5534aacb7cc2f5d94d6ac",
+                "key": "ffe7cbb74a1b2d7609e8df8999498c1f"
+            },
+            {
+                "keyId": "f2341dd862225866a3667f2557b68b5b",
+                "key": "b9748669776855a0671905b4ef976194"
+            },
+            {
+                "keyId": "0af3612f53a054d2808ad058d871dc7c",
+                "key": "365cc36b902c617d14f3115761de5162"
+            }
+        ]
+    },
+    {
+        "name": "Nandighosha TV",
+        "id": "1427",
+        "category": "News",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Nandighosha_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Nandighosha_BTS/WDVLive/*~hmac=8f0ae259cdf44c62959e86d538fe4604716b0b8dd481d4d541acf393e5ec2647",
+        "logo": "https://img.media.jio.com/imagespublic/0/54/301194_1645625398804_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "214692c772125033ad75b5a838dbbb72",
+                "key": "13abde4855cabfc03be5af1b09568ec6"
+            },
+            {
+                "keyId": "df0539c9fedd59b684ebf9ff546fbba5",
+                "key": "3c839cd91693550d6375a1b41960834d"
+            },
+            {
+                "keyId": "362bc30f0e9353e285523b58d504bf33",
+                "key": "20de9c42fb67f88feeae5260ce9718de"
+            },
+            {
+                "keyId": "7a36758cd3f852029478367052673161",
+                "key": "10534cad6f4694d2c69b131df560c380"
+            },
+            {
+                "keyId": "ff188c3fff735d0c94743a16635455bf",
+                "key": "3894513b3cae67415c5b22576ca96f71"
+            }
+        ]
+    },
+    {
+        "name": "Colors Cineplex Superhits",
+        "id": "1450",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsCineplexSuperhit_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/ColorsCineplexSuperhit_BTS/WDVLive/*~hmac=dce0f8060825b93d3668e1fd61cd8b4d177c3c246eedf3e6751efe12d831d9be",
+        "logo": "https://img.media.jio.com/imagespublic/60/76/301384_1683104124385_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "e6155ab8c7085be892141ab0bee9fffb",
+                "key": "8295ae40c472be09795ce9bbdd9524a6"
+            },
+            {
+                "keyId": "c29659d415e95f33883ef00817f3022a",
+                "key": "d56cad9f8a0036bb88a60f389a29075c"
+            },
+            {
+                "keyId": "bd7fef10257850f39ff9a38a93afd966",
+                "key": "d1b4180b35ac7df8409d6e8cefa56779"
+            },
+            {
+                "keyId": "fde2920f1c7d53e78ba09a06cd964923",
+                "key": "f7012dfb6b033de4acccfd8dd558e581"
+            },
+            {
+                "keyId": "ade44c346c555fae9de0d8fbc1be65f9",
+                "key": "12208829574e5df4940be8eadc12d631"
+            }
+        ]
+    },
+    {
+        "name": "Colors Cineplex HD",
+        "id": "1477",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsCineplexHD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/ColorsCineplexHD_BTS/WDVLive/*~hmac=5ba8d0f10f85fa726af3b4086d601fe94c2d02bbf142198037ae5b01619c67d5",
+        "logo": "https://img.media.jio.com/imagespublic/2/73/301385_1701154305411_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "8ea588319b7e52448fb54e12a0f57582",
+                "key": "402f286cddfda49969e35730b63ee9c8"
+            },
+            {
+                "keyId": "fd351bb50af8578381b76f1dd5d15ea1",
+                "key": "66cf94c16134ac4c0714d35df3dc3e8f"
+            },
+            {
+                "keyId": "525ba723a77f561789366f6dc558cace",
+                "key": "37dfc1693b3fb2cc93c8094c6911beee"
+            },
+            {
+                "keyId": "1ae6b6fe48c159a5897bf5e8688ceea8",
+                "key": "afac929928ec077c3837e0607d47954a"
+            },
+            {
+                "keyId": "e54880bfc4d8503b8c4dc666b7b8d455",
+                "key": "e454d59841ae47d57e3f12b31ba590c8"
+            }
+        ]
+    },
+    {
+        "name": "Argus News",
+        "id": "1481",
+        "category": "News",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Argus_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Argus_TV_BTS/WDVLive/*~hmac=f8af3438bfb78b3ea4a95e65b4c778fb8ed6923d4a3c1184ef847777eafacfcf",
+        "logo": "https://img.media.jio.com/imagespublic/32/78/301248_1651661491907_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "83d6b47b411958119d056db625b4a934",
+                "key": "f441a69bb02a113248e53b6d513b77cc"
+            },
+            {
+                "keyId": "54a7bf5c27565324baf3968d97229fbf",
+                "key": "1ec935a1ca877a978ad98174ca92d46a"
+            },
+            {
+                "keyId": "3cb7aca406455b45b43e714122c449d9",
+                "key": "e214028de49109b66fabe502afd9a97a"
+            },
+            {
+                "keyId": "504baec02882526892b9a00ad8cd40c0",
+                "key": "02379ff17ccc1b4cc4eb2612df594948"
+            },
+            {
+                "keyId": "b0e6b2de29795356abe951608d457284",
+                "key": "ec814c4d827fc439cbe2c85a5fdd6a52"
+            }
+        ]
+    },
+    {
+        "name": "Public Movies",
+        "id": "1633",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Public_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Public_Movies_BTS/WDVLive/*~hmac=100d536c71ccb8fa2866111afabf719dc9fff1878804d67331fbbc568c0a6c9c",
+        "logo": "https://img.media.jio.com/imagespublic/66/49/301484_1689783674991_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "836c740692ee529cbb619cd7cfeccab4",
+                "key": "76cde01af83a491d76e162ecf4becd09"
+            },
+            {
+                "keyId": "6bd109e37a555efba39f41c02620c3d2",
+                "key": "a28c3d928c6182314bbcf89e719bd550"
+            },
+            {
+                "keyId": "36ae892b7e925352bcf24314a7cc5f4a",
+                "key": "0acdadfd2b17199ccc7c869b24eb7416"
+            },
+            {
+                "keyId": "3481ad8089515f149b30a5febe69dc68",
+                "key": "850bc73caa80cec2f88b92b03c847b2d"
+            },
+            {
+                "keyId": "9411d49500b75072ba6f58e43423a40c",
+                "key": "39666366258c0595a56908abd127009f"
+            }
+        ]
+    },
+    {
+        "name": "ETV Cinema HD",
+        "id": "1665",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Cinema_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/ETV_Cinema_HD_BTS/WDVLive/*~hmac=bd9b7a3fdc0b21093f0ab8980c72d6460f4e6f99ee633db6ba9b01c74f7f1fd5",
+        "logo": "https://img.media.jio.com/tvpimages/51/63/301703_1753177812682_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "9101551b976f51118db890cda922e915",
+                "key": "9ad19b4dee57f2620df2b0bb0d9c3d66"
+            },
+            {
+                "keyId": "9a5c3fa2750a5138a2e73cb1b892a061",
+                "key": "ea5a611dc65caaf9a080b609f57d90b9"
+            },
+            {
+                "keyId": "92dbf9b1425f56008032fa42cbcd8709",
+                "key": "63f5d5d8eb5891828e5f64652c05f11f"
+            },
+            {
+                "keyId": "aa955bf6d804527c96af9fed6063387b",
+                "key": "b8feb47378bb1d4a85bbc17f27c8b18a"
+            },
+            {
+                "keyId": "70dea49df2dd57a3baf1e29f8f83c1f8",
+                "key": "f842ad6fadcb9cde0661f7e9bfccfdb0"
+            }
+        ]
+    },
+    {
+        "name": "Rongeen TV",
+        "id": "1667",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Rongeen_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Rongeen_TV_BTS/WDVLive/*~hmac=e0c509bc62121daa6bd1dcfe2dd7ac04e307d2883ad8b163548cf3486484a76b",
+        "logo": "https://img.media.jio.com/imagespublic/28/33/301777_1722674341078_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "0f589bc9429051d196d515a9c120aed5",
+                "key": "8d7ecbef4f722de773aa5956f22f75ba"
+            },
+            {
+                "keyId": "e79e54723ddb5a88acc1af4afa0b775b",
+                "key": "784af87404ee8fea99381a2a21af8d6c"
+            },
+            {
+                "keyId": "00ac6b5a7820576e846bdf23ad78f314",
+                "key": "be29bc298b950dc0dfd065f6ae0b5112"
+            },
+            {
+                "keyId": "84ef18923b61594ca8aa2a70f0036207",
+                "key": "ea9d7e6e0cce7ed68d5c0d985f818724"
+            },
+            {
+                "keyId": "7fc2d20f9759514da5947770586e91a9",
+                "key": "d59a5237664ce4b79da8c807af96eaf7"
+            }
+        ]
+    },
+    {
+        "name": "Zee Classic",
+        "id": "1691",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeClassicSD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556915~exp=1796578515~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=f38546a492cb69f4eae93df0614c4ebb5073b74105fe85e7b52115337e3eee6e",
+        "logo": "https://img.media.jio.com/tvpimages/18/29/300374_1768298259305_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "9cc3ecd62e0c573c8290d06012aeb0b7",
+                "key": "a1b674c4b99cf993e07a703b1991ffb6"
+            },
+            {
+                "keyId": "d2aaf9dc3f165be5973078114f39a404",
+                "key": "37eb60ac36fcb79cdc61873e2e344ca0"
+            },
+            {
+                "keyId": "3f9b0df9e5cf5ddaac5ecb9dbde78e90",
+                "key": "a8785da8f516b51bf0f6ae4455751ac2"
+            },
+            {
+                "keyId": "0d5f5d55b69f59498c822cbf351e278d",
+                "key": "4f67e1403384b9815bb15b56c7a03abf"
+            },
+            {
+                "keyId": "5486cdf952e7504693de561eb56545b4",
+                "key": "83e0d2442faff2af5be31175d1e1f9ec"
+            }
+        ]
+    },
+    {
+        "name": "Colors Cineplex Bollywood",
+        "id": "1763",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsCineplexBollywood_BTS/WDVLive/index.mpd?__hdnea__=st=1796556915~exp=1796578515~acl=/bpk-tv/ColorsCineplexBollywood_BTS/WDVLive/*~hmac=47e7d51ca4ce982f38bea105a6ae06150728015139ba5620b190b2f421154491",
+        "logo": "https://img.media.jio.com/imagespublic/26/56/301024_1619522311288_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "756763a5d99053b4bd65813bd9a9f907",
+                "key": "043276975b2680b7b8b63591a26528e0"
+            },
+            {
+                "keyId": "5da7836c77cb5ea89835bca1174881f8",
+                "key": "b5fd398d4965c01da20d7a218eae75f3"
+            },
+            {
+                "keyId": "8cdce560f1e55fe4b8db4f456c3d0143",
+                "key": "c3d4e9b5fe5253ee4af3b5c4716f3ccc"
+            },
+            {
+                "keyId": "df97f9d0b17b5e66a6d1ab2316fae21c",
+                "key": "e8afbee62b73529075a9f7815670f90b"
+            },
+            {
+                "keyId": "5c63c965d93e508395cefb7dc3404adf",
+                "key": "6d9b468c1499a56d21b6d0876aed44c6"
+            }
+        ]
+    },
+    {
+        "name": "7X Music",
+        "id": "1871",
+        "category": "Music",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/7X_Music_BTS/WDVLive/index.mpd?__hdnea__=st=1796556915~exp=1796578515~acl=/bpk-tv/7X_Music_BTS/WDVLive/*~hmac=e47263c41867f885d90c7e8d8ae1a16169b53db5850b404c6adf4cdb1ba05ff2",
+        "logo": "https://img.media.jio.com/tvpimages/29/51/301096_1754932090564_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "d361c9914fab54e6bc70e4327965ca3a",
+                "key": "3a84d1cc7681f26592f32b5a4d10bc67"
+            },
+            {
+                "keyId": "708fd31e89e758348852b69a9e97fb32",
+                "key": "331c422de3cf2f85faa536347b926ec3"
+            },
+            {
+                "keyId": "3e73377c866c5f378f39418f7b10b756",
+                "key": "b1d9ae6658fbe6e67c82bb5443b93787"
+            },
+            {
+                "keyId": "0e0e1af39f425fe89c5971fc829d0e99",
+                "key": "cbea3de285ff2ad5b83b1a64a9c3ff13"
+            },
+            {
+                "keyId": "f7c28099822759d6994348a6661c49c2",
+                "key": "514ce8ab21e6c2c88dff53e0293cfc54"
+            }
+        ]
+    },
+    {
         "name": "&Pictures",
         "id": "185",
         "category": "Movies",
@@ -324,6 +846,702 @@
             {
                 "keyId": "4350b9a03068551b89d2234285e385fb",
                 "key": "c2ccc73227a4506f76a0c562a609da85"
+            }
+        ]
+    },
+    {
+        "name": "Sidharth Gold",
+        "id": "1957",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sidharth_Gold_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Sidharth_Gold_BTS/WDVLive/*~hmac=5a281b06c70dbe802c499a250a873d9aee4530f5c4a26724df3f7043773fcbba",
+        "logo": "https://img.media.jio.com/imagespublic/69/41/301208_1647085337076_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "ee01410e72d052188bd71387514e3b75",
+                "key": "6570fa5ad2cfe81040e91773f32c4c13"
+            },
+            {
+                "keyId": "77ccc1196daa5e90a0b8186a338ff781",
+                "key": "5798f7357061a0121847bfcc7e871264"
+            },
+            {
+                "keyId": "966dfc4a13a35e7fba8566f764c51d7b",
+                "key": "c66f0a29a6ed7948b2988b543a65fb0c"
+            },
+            {
+                "keyId": "ed78a8d0dbee5a7ca806e99b8a38cfdc",
+                "key": "1c50ff230f7532ab2025ad85a4cfdeda"
+            },
+            {
+                "keyId": "a786f7dd9dac5531a2801a6ecb1cacf5",
+                "key": "901cb64401d9aa20a0bf3b089cc5081f"
+            }
+        ]
+    },
+    {
+        "name": "Sidharth TV",
+        "id": "1956",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sidharth_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Sidharth_TV_BTS/WDVLive/*~hmac=18227dddd23a034372ea214c81849c7cf63351e8db86b714558d6760aa70f4d6",
+        "logo": "https://img.media.jio.com/imagespublic/82/30/301204_1646815804086_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "80d6a2173f995895be0e0dc58d4946d2",
+                "key": "44174a93cf1460188b527d3b4caa9d7a"
+            },
+            {
+                "keyId": "144504a0450950ee882fb82f68a7e72e",
+                "key": "26406143b62ca40ab04f8c880f5b3e21"
+            },
+            {
+                "keyId": "f907e8bc0ef159119f2ac5d81d40a646",
+                "key": "e87c17b72a66511160a43dfe8eb30afb"
+            },
+            {
+                "keyId": "a2fad9c17ab05403abb57e35b5c84607",
+                "key": "511dddda0f1507a257381e6355282d98"
+            },
+            {
+                "keyId": "3997b762de7b55ed8fe15e9ad9938a12",
+                "key": "afd5497bd33dca150fc0ea27173ac6c4"
+            }
+        ]
+    },
+    {
+        "name": "Shemaroo TV",
+        "id": "1961",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Shemaroo_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Shemaroo_TV_BTS/WDVLive/*~hmac=66d2a4c99b4314a6b94d9d0d39d4b57b6b071d143005280c9b1bc40f1692c4bd",
+        "logo": "https://img.media.jio.com/imagespublic/60/81/301207_1646912578155_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "0bc567f8c1d55e979a2a5382bccba17c",
+                "key": "ae22947e4d57180ae7e2ca7c76af4423"
+            },
+            {
+                "keyId": "a01a20c1317d56729a9808a1b5c51a2a",
+                "key": "93a75397c4105a0c137e5e4f052acd7a"
+            },
+            {
+                "keyId": "9bcc00a66cd959cb88ebb71d96432968",
+                "key": "e4b22c26f42ff85c5e0da095caf18107"
+            },
+            {
+                "keyId": "d6bac8ec88a555658ba1557db9f994c6",
+                "key": "cb212547fc3516611960d7fa778ba8c3"
+            },
+            {
+                "keyId": "f8eaacc6d8725c59976df906f37b3690",
+                "key": "e402ed6776e99e045c025d909924639c"
+            }
+        ]
+    },
+    {
+        "name": "Bhojpuri Junction",
+        "id": "2229",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Bhojpuri_Junction_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Bhojpuri_Junction_BTS/WDVLive/*~hmac=b93bf1adb0164b84b7528c1f0c7091f9a88703ba6aa95b58ba2462cf3cc56e4a",
+        "logo": "https://img.media.jio.com/imagespublic/94/34/301318_1670477897907_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "da6e1eca6c2f52c38264bea03554e864",
+                "key": "16a38b64a34ae6ccba2bb7289e960b26"
+            },
+            {
+                "keyId": "50b0d555b49b5e10b76b2531eafc20d2",
+                "key": "a2ab8858a9f66b89b8eb63cac6daf82d"
+            },
+            {
+                "keyId": "55563125803151a2910f7aa32665573e",
+                "key": "7c7dbb958eaea9cb434e2f601e436493"
+            },
+            {
+                "keyId": "5b9a3382bd145383a1fe548918a3c983",
+                "key": "712d9779368142b7430958aa5a6b7a51"
+            },
+            {
+                "keyId": "8ccc19b1e92a58cfbf4ac3a18e95fcf8",
+                "key": "770d67a4431ef416e5e852b16784bb31"
+            }
+        ]
+    },
+    {
+        "name": "Desi Music Station",
+        "id": "2252",
+        "category": "Music",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Desi_Music_Station_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Desi_Music_Station_BTS/WDVLive/*~hmac=50911b81a07ed72d310b24e1116e780182dcef3e0753873470bd51f25b6893e9",
+        "logo": "https://img.media.jio.com/imagespublic/85/33/301319_1673262322400_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "1bde3e77dac25637a4e9dd8d4a7563c5",
+                "key": "5893ae698793eb8165cb349ebf1730eb"
+            },
+            {
+                "keyId": "fbeb49237c545722822652c21634ae87",
+                "key": "c287129e0d35e67c78cfd734444dabd2"
+            },
+            {
+                "keyId": "49e71c7cce1e5f429daa7b055b557db2",
+                "key": "0a9f4706b00c59c979430c58c9c712fa"
+            },
+            {
+                "keyId": "13b62f646f13574aa71cca44e941c157",
+                "key": "716e841dea3c1cf0efede885bce1729c"
+            },
+            {
+                "keyId": "69046a55ff5356579d0324997ed53b66",
+                "key": "44de70ddee7a2d03f6bc618399e9334a"
+            }
+        ]
+    },
+    {
+        "name": "Wild Earth",
+        "id": "2437",
+        "category": "Infotainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Wild_Earth_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Wild_Earth_BTS/WDVLive/*~hmac=c289bbf96fcc8c112e6fa5b9f3ef973dd4ba06be5f71ad08002d77d8ac816a61",
+        "logo": "https://img.media.jio.com/imagespublic/19/3/301364_1680015419804_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "c9b4456c24fa5a1b988b12e890c408bf",
+                "key": "23425ca64f39aab78e76170bf9ae8cb6"
+            },
+            {
+                "keyId": "24aed9d0cec55d87ae77d22c0a82cab8",
+                "key": "65dba221dfa038041435b9b207429cd1"
+            },
+            {
+                "keyId": "d19bf00b288a5652b8fcbcea30baf7c5",
+                "key": "841a12bb60f556c2a72230a74e024d9c"
+            },
+            {
+                "keyId": "be8acf859ec75a68aedbac0c19a48a9b",
+                "key": "16c91ca54bd6ec31fa0d134b61d954cb"
+            },
+            {
+                "keyId": "9698772b63c753328f6eea5ec325f73b",
+                "key": "a8f9db594fa630324bc3906e5b2de2bb"
+            }
+        ]
+    },
+    {
+        "name": "Anmol Cinema 2",
+        "id": "2761",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmolCinema2_BTS/WDVLive/index.mpd?__hdnea__=st=1796556915~exp=1796578515~acl=/bpk-tv/ZeeAnmolCinema2_BTS/WDVLive/*~hmac=181e4cfdd346c6ceb2b33fb2b7c4398afbf9450c99145e88d5fca88f46c94233",
+        "logo": "https://img.media.jio.com/tvpimages/27/32/300332_1753871146752_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "40f7535ea39f50f780eb12c80f53aeb3",
+                "key": "79972bab850dd4d5e9352c4b44aeda3a"
+            },
+            {
+                "keyId": "7259fc84ef195c6eb232b40e27e6d3cb",
+                "key": "3eac2a68042a3670d809c706f86629dd"
+            },
+            {
+                "keyId": "d51d3d1a5d4f5cc595a255490dea4f95",
+                "key": "743a7ef58a21b1427f932dcb639aeb16"
+            },
+            {
+                "keyId": "972bdcd38a3a5e3c9d5298f81f624f8c",
+                "key": "017ceda8c1d94f6f7086835917fd9751"
+            },
+            {
+                "keyId": "67128bfb5099549095d957ca4d1c107a",
+                "key": "c9f0fcbcfbe64926bba574809b40eeb6"
+            }
+        ]
+    },
+    {
+        "name": "Power Kids TV",
+        "id": "2774",
+        "category": "Kids",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Power_Kids_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Power_Kids_TV_BTS/WDVLive/*~hmac=020acc7f4fd8ca7db2bd6aabc6b5278431722ac79400bb1937af4821b9ac385a",
+        "logo": "https://img.media.jio.com/tvpimages/2/1/301508_1790089392993_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "2707287f7e8c5ddb8c0b7b6ec151e0df",
+                "key": "bd209eae76ea340a61f4a70f1c4ca61f"
+            },
+            {
+                "keyId": "6c6f69d722c2500f8e30a3a563bbce1c",
+                "key": "5958795aead72eb4388f8ddbc49bc8ef"
+            },
+            {
+                "keyId": "2c56107c00f05b84991aea28df6cb014",
+                "key": "a3f1ae7f2669a368bc30f1013cc944c2"
+            },
+            {
+                "keyId": "4d97314d1923541e802d905366b15ceb",
+                "key": "fd485e850c07f6419ff966fee34d56ff"
+            },
+            {
+                "keyId": "7870350cb34a5c6aafefebe4abbfa69e",
+                "key": "81880da88858a7c584b15fe3d95e2c68"
+            }
+        ]
+    },
+    {
+        "name": "Sony MAX HD",
+        "id": "2832",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sony_Max_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556915~exp=1796578515~acl=/bpk-tv/Sony_Max_HD_BTS/WDVLive/*~hmac=a985fead75978382c880e78338c1ead0cd7f26d35f03f35fadf84524efdd5f21",
+        "logo": "https://img.media.jio.com/tvpimages/3/1/300277_1753198063650_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "324d3f6dd8be59669afac0762a00beb7",
+                "key": "b0b285a8f02fbec0a6f78c160c458a47"
+            },
+            {
+                "keyId": "55f62bac267257e3b6810394d161f400",
+                "key": "c3ecc82b1791d8f78373291c1a9204eb"
+            },
+            {
+                "keyId": "894eaf1fa4a150e190e7a14a56978407",
+                "key": "1817416b5b4c85dcfb4e7ccbf831e7b0"
+            },
+            {
+                "keyId": "7e4f61dbc437544c9d7b1a207f30ceea",
+                "key": "d5f4e887dc4566b271c20742d5f68788"
+            },
+            {
+                "keyId": "f993a5ce06aa500bae37bdc06ce7c377",
+                "key": "a3bfed1600ac7496f0c70c6913c3819a"
+            }
+        ]
+    },
+    {
+        "name": "Sony WAH",
+        "id": "2835",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sony_Wah_BTS/WDVLive/index.mpd?__hdnea__=st=1796556915~exp=1796578515~acl=/bpk-tv/Sony_Wah_BTS/WDVLive/*~hmac=d0f2be06a40e62e517ab652dd64d688e0d0ccc96c44e6eb0c79e502238ad1064",
+        "logo": "https://img.media.jio.com/tvpimages/75/37/300269_1753198012625_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "121c0cf03d735924a1d4adb2e72cf9d5",
+                "key": "73e57e617678c013bdbf3355d427fee6"
+            },
+            {
+                "keyId": "a6af997d74f45204abab56d420307ba6",
+                "key": "c7ee9b01110b7097690b6e1cc7881917"
+            },
+            {
+                "keyId": "c8262e98d5105802b87ed0ed4f36210c",
+                "key": "9984c511d4694d67aa03567a17d70fef"
+            },
+            {
+                "keyId": "1cd886510025564c87ba125c99da33c2",
+                "key": "e677ab6be7cde65ead6a1b06c79d96ab"
+            },
+            {
+                "keyId": "123ae089270b5b30af4e231522d5e416",
+                "key": "bc87888d12568f4422337acac383779c"
+            }
+        ]
+    },
+     {
+        "name": "Sony MAX 2",
+        "id": "2834",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sony_MAX2_BTS/WDVLive/index.mpd?__hdnea__=st=1796556916~exp=1796578516~acl=/bpk-tv/Sony_MAX2_BTS/WDVLive/*~hmac=89cb267d54bd31c2f2b7be5bdae64924616233eb3c3fcd0bba0e3a961bba84d1",
+        "logo": "https://img.media.jio.com/imagespublic/81/86/301559_1697790594048_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "e6747f14bca759f3901f60bb6d21bff9",
+                "key": "b8de2b210461c1e72d310a63861a8ecf"
+            },
+            {
+                "keyId": "13f768ab77d65b86bf58220222d4dcd5",
+                "key": "9a66eee6ba47cee9ca5a85917b20f843"
+            },
+            {
+                "keyId": "0e045197d8925853854ce3939f1d10a3",
+                "key": "50e7cbe8a1c5c3c1754ae83348aba3b7"
+            },
+            {
+                "keyId": "47498c7f847c5d31a350305e76f28638",
+                "key": "ae785f83923fbdcdc92e021fb2c3a372"
+            },
+            {
+                "keyId": "39f8e597beb856e4bfc021dddc284a40",
+                "key": "5f8e6a1503e1844e61af7bdf4f364c0d"
+            }
+        ]
+    },
+    {
+        "name": "Dhoom Music Bangla",
+        "id": "3006",
+        "category": "Music",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Dhoom_Music_Bangla_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Dhoom_Music_Bangla_BTS/WDVLive/*~hmac=1c9ed1c5d122b53c5d3f1c7781ae6103b1e0ab97086bc42b4dd74a9eb546d842",
+        "logo": "https://img.media.jio.com/tvpimages/47/54/301652_1754936100930_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "2088e8f185d15f1099020fa4fd3b43ac",
+                "key": "533d3de321541d6a71e5bcaa51d1cbd7"
+            },
+            {
+                "keyId": "16d118ccfec85e18adfa1d8e6aa16a0c",
+                "key": "f90433aa8c8fd28f34b1dae794b89c5d"
+            },
+            {
+                "keyId": "67e69e0328585e778d715b017041ea81",
+                "key": "a99ccda289533103ee2d2ac9b7c7dd11"
+            },
+            {
+                "keyId": "b70ba39fe4ac554aa1837bc4d8198a0a",
+                "key": "85310c2fdc042ddd6eacdcd5dd9034be"
+            },
+            {
+                "keyId": "35ce17429a425b3eae6963be341bbb87",
+                "key": "421c19ffb3adb04e60b2cb33805a1dc1"
+            }
+        ]
+    },
+    {
+        "name": "Rupashi Bangla",
+        "id": "3005",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Rupashi_Bangla_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Rupashi_Bangla_BTS/WDVLive/*~hmac=6dc3b7e998486e66b92e7f9cf5ac143a9106e5c3843875a180b6fbde8d305345",
+        "logo": "https://img.media.jio.com/tvpimages/10/11/301653_1754938474156_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "7343f7afd3bb590e8297e00fb57df14f",
+                "key": "ba2aea43c753f810daabc9ac00e8c510"
+            },
+            {
+                "keyId": "72934887af955973a66a6dbf3c9082b0",
+                "key": "6df1cf48b8b14fc4dcee2772a9daeb70"
+            },
+            {
+                "keyId": "e93d085097f959a3af7c6ffe276e6afc",
+                "key": "c879d2ee0b521f2b8b0579731d812b69"
+            },
+            {
+                "keyId": "900efba949d053c9a78a0bb73f7ef525",
+                "key": "eb3a5a4336eea9b29ecf738292a876d8"
+            },
+            {
+                "keyId": "89f351188ae15e4384a4d120ec9f8208",
+                "key": "3112625b68dade5a569ec9799bb7cc9e"
+            }
+        ]
+    },
+    {
+        "name": "Maya Tv",
+        "id": "3008",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Maya_Tv_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Maya_Tv_BTS/WDVLive/*~hmac=f33bf3a474b6b79c2c50d6ca67bbf9c4f5b4cfe7c905c900a56bad071e036e2d",
+        "logo": "https://img.media.jio.com/imagespublic/57/92/301650_1709115390436_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "a9ca8a7f36b4593fa595f14f02afc2c6",
+                "key": "3566b168ff97c3f61a09b8e5ef1a4077"
+            },
+            {
+                "keyId": "42e979a08a885794b251a0efbb994384",
+                "key": "5ea17038db6b11f7375387389e77c0d5"
+            },
+            {
+                "keyId": "9de01f64c57c5e058d9b8cdf65ed4b4a",
+                "key": "d9cd423c846fb531471b6a2e8e72b2c5"
+            },
+            {
+                "keyId": "ab2110eee2265d5e94fdd485b7411480",
+                "key": "462a5fcdc5af49ef8ca009376366a3c2"
+            },
+            {
+                "keyId": "c98affd957eb5c81aee1390cb5dc38bc",
+                "key": "282d0800491b9614cf078b64f7a1dd55"
+            }
+        ]
+    },
+    {
+        "name": "Unique Tv",
+        "id": "3022",
+        "category": "Kids",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Unique_Tv_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Unique_Tv_BTS/WDVLive/*~hmac=ab4d8a205321606b382c3d389bbcc45b0b593d3aca9b5b5b76afbc30c985f787",
+        "logo": "https://img.media.jio.com/imagespublic/25/94/301679_1713349268035_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "5d59bbd3c145538089eb4b0161f08bd9",
+                "key": "2d10ebdaee39f455cd59a8a9bdd46b8d"
+            },
+            {
+                "keyId": "ca7b30823b145456ad8cb1ab74252ab8",
+                "key": "70ced2eff4add1616ba665ebd54de772"
+            },
+            {
+                "keyId": "b6f5abd3419454a993bde5706834fa2f",
+                "key": "0106b63d13bc4cc4778455a135aed005"
+            },
+            {
+                "keyId": "c28a7fd0b03c59d9993ab8bd096eda12",
+                "key": "e8dc5ce503f95342abcc2cafdeb8f971"
+            },
+            {
+                "keyId": "d610f598ae845a65ac1fe008ef035390",
+                "key": "189ff582594525ad0a006e67c55ce13c"
+            }
+        ]
+    },
+    {
+        "name": "Zee Thirai HD",
+        "id": "3051",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeThiraiHD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556920~exp=1796578520~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=1e5112743abf2f9e4c8accead78d0d5fcaa292de43db219cb87adf8d9f9b14cd",
+        "logo": "https://img.media.jio.com/tvpimages/59/93/304103_1768465079003_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "58d0716748ee52f4a55cf7baa6e072bb",
+                "key": "8fc185a1015f026fec82236bb0e096f4"
+            },
+            {
+                "keyId": "88aaf3c74a8258ce8c75c74d259e9d95",
+                "key": "12c0cc0b355a86ff3e942123284b94fa"
+            },
+            {
+                "keyId": "7ddfa2e971cd5ebf8d5337f404ed2878",
+                "key": "49d966969a62e77d4ff1004772988b61"
+            },
+            {
+                "keyId": "c87a82b43b1e5902829e408335628cd4",
+                "key": "7b858623533c561989358530c6ad7af7"
+            },
+            {
+                "keyId": "c2d762acbea256c0bd67b92d59f69757",
+                "key": "46c59697457af3a687426a4691393774"
+            }
+        ]
+    },
+    {
+        "name": "Sundrani TV",
+        "id": "3083",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sundrani_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Sundrani_TV_BTS/WDVLive/*~hmac=67fb87ee99ad9c6c7074ec1ef35b7d4e29e067229357d99d95d4e5ff4a6c1290",
+        "logo": "https://img.media.jio.com/imagespublic/62/95/301775_1722594324134_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "0f6105f2948557478ac0f7980ca312ba",
+                "key": "fb86da3be08c33703f5a5eeb4c361554"
+            },
+            {
+                "keyId": "7248c08a1dda5530a47ba91166f16db8",
+                "key": "6d8d650d95234d527a53a5205c90577e"
+            },
+            {
+                "keyId": "94204e125b87524f9d3e31aeaa5f00cf",
+                "key": "c32e53c5551b6e7f6200104682fdbe8b"
+            },
+            {
+                "keyId": "f3205346b21c59edae2d026d1a048dc4",
+                "key": "70275f1dc671a42c24571cd481dff8a4"
+            },
+            {
+                "keyId": "413f061b4f19579ba6814a738638820f",
+                "key": "43585cc00e2f53290ea8fccea73df115"
+            }
+        ]
+    },
+    {
+        "name": "Taiwan Plus",
+        "id": "3084",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Taiwan_Plus_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Taiwan_Plus_BTS/WDVLive/*~hmac=b72869b2ba3d7d19f76ada04a02dc77a94a059aa0c91a66fe740a5c0c9982633",
+        "logo": "https://img.media.jio.com/imagespublic/25/18/301779_1722947228714_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "330e5ac432435f5983c31900412ed3ad",
+                "key": "3842c5128e46a06614a351a3afc15429"
+            },
+            {
+                "keyId": "40e9bd4126a459b79bf7d901152390b3",
+                "key": "1ab6a43c4cafbcbdf9089fb431f3ff5c"
+            },
+            {
+                "keyId": "495c7c870ddf5732ac7366348e4d6f95",
+                "key": "92a8b56a9ee1992e3850239126e9f9d8"
+            },
+            {
+                "keyId": "74e29dbdcd2e50b2a04ba2a35809c1ad",
+                "key": "cf8c32d9bc7fa5bfc150ed1e6c467a33"
+            },
+            {
+                "keyId": "b6ca7de265e4503ca6b43f85ec681226",
+                "key": "c57eabee6bfeb953ec666c8762acef8e"
+            }
+        ]
+    },
+    {
+        "name": "Naxatra News",
+        "id": "3086",
+        "category": "News",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NAXATRASAMACHARPLUS_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/NAXATRASAMACHARPLUS_BTS/WDVLive/*~hmac=9e1f9a635ee60102a7cb323c34e4543ecb4c8b6f714e23f62d2badceb818d053",
+        "logo": "https://img.media.jio.com/tvpimages/9/41/301780_1788171859940_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "2b18665e9f1c58df91e181047d52ef56",
+                "key": "51823c23b9bd564d90dfed98dd6bd563"
+            },
+            {
+                "keyId": "a2c0d38c029055c4bc578e4157a0704f",
+                "key": "f102a5a0ae898a586f1507bc149e46c3"
+            },
+            {
+                "keyId": "a17ec030388556a887e75acf4f72cc1f",
+                "key": "5d25b5f9e9928c47dfda195aea09283c"
+            },
+            {
+                "keyId": "1cb0c370d865540098b8af288798e419",
+                "key": "6a8531b42e05d0f70b873be850f09402"
+            },
+            {
+                "keyId": "35472e9df5455a90801d1e0057c168a7",
+                "key": "478e5f3c7e03b414128180bfeaee0117"
+            }
+        ]
+    },
+    {
+        "name": "Star Gold Thrills",
+        "id": "3098",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Thrills_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Gold_Thrills_BTS/WDVLive/*~hmac=d86327484b08b147e30f5e8d23f0b8478368fa6c8a29f1751fbdd31f63da5c81",
+        "logo": "https://img.media.jio.com/tvpimages/0/16/302108_1753186947155_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "78ba6a1a77d0513c89c0f83fa36d5610",
+                "key": "81c2038627d0dc2be6987f515693f5e9"
+            },
+            {
+                "keyId": "c4482270cc0e593e84707b4f57f68b6a",
+                "key": "ea6d5a68c7d4533719b307e7b4701c38"
+            },
+            {
+                "keyId": "f5d2e11810a05c028e52bd099b422c6c",
+                "key": "d105220308c713f9e9af1190542276f6"
+            },
+            {
+                "keyId": "676f2f9575d35d2e947a998a77b01c03",
+                "key": "9189716fd1d0193b1cc4546e56ea3ba6"
+            },
+            {
+                "keyId": "99bbf15137485dc2ba3da4f0e0a69e98",
+                "key": "5b43588f4cf039e5e54d3e6d8a948550"
+            }
+        ]
+    },
+    {
+        "name": "Star Gold Romance",
+        "id": "3097",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Romance_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Gold_Romance_BTS/WDVLive/*~hmac=88376764c959c75a4656b0c8819a79f211c12ad7186cdd2ec5b8cce226263fc1",
+        "logo": "https://img.media.jio.com/tvpimages/26/56/302103_1753186906147_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "8c78072ee848511882ad863d43a6c4fe",
+                "key": "264037ff801602e3dcfe927bcef8c90a"
+            },
+            {
+                "keyId": "d670b6369f7c5b92919baf16f2e82ac8",
+                "key": "c26ca1eb6195beb190901d8b1a5e2731"
+            },
+            {
+                "keyId": "62b3554475e05dadbcca01c092f3bcdf",
+                "key": "c4d7c813a30b4657dcca9d8a658c1345"
+            },
+            {
+                "keyId": "5c2d28e3b667527aa0588bcc612c894b",
+                "key": "3e82eef9b5d5c5d2b9b1479918c552ef"
+            },
+            {
+                "keyId": "e02f67a6cff2511b94eb9b5caa74427d",
+                "key": "4d3c9eeaef4389daa561204bf8b94810"
+            }
+        ]
+    },
+    {
+        "name": "Star Gold 2 HD",
+        "id": "3096",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=af3f4ffe3a92f593f1d7641a670b2ffd3f09a88312f3b3fcb195d0735ef4df0b",
+        "logo": "https://img.media.jio.com/tvpimages/73/72/302104_1753204022099_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "89ef6ed31dc95fe6a93d419c9e1ec170",
+                "key": "f4febdd6a9e606a5886af20233491466"
+            },
+            {
+                "keyId": "c36a6e569233553aba59769f4836fdc5",
+                "key": "8dc7e83aebd6aaa7cd024d273ec04354"
+            },
+            {
+                "keyId": "40f43a4517f8546a920c02b41da475f9",
+                "key": "74bef3786bf0cd52f5953de55fd73ecc"
+            },
+            {
+                "keyId": "2ac1945910ad5236962147f22f1a6a97",
+                "key": "953279bc4dfa0aa40decf919ca388568"
+            },
+            {
+                "keyId": "43155c2950d55de094d215bc4b1bbee5",
+                "key": "aeb7b0f26f5d97a185f1ddf4de7258b2"
+            }
+        ]
+    },
+    {
+        "name": "Pravah Pictures",
+        "id": "3099",
+        "category": "Movies",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=bb63f9c8d85c81276f8ef1be370898fa0239e53fc5bdf8c28db1ef62c3b35972",
+        "logo": "https://img.media.jio.com/tvpimages/1/56/302102_1753201904609_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "361676e3fdd35743bcad0d240d4b75c5",
+                "key": "2f2e5babfe2d5e31eeb683c12572d17e"
+            },
+            {
+                "keyId": "eabfa370506e546f803535e515d6e591",
+                "key": "33671b02dcee9dfaca7c37a7b5cc81a1"
+            },
+            {
+                "keyId": "b0113d6060525d139dc572307a317223",
+                "key": "5d0ca6e12ee9782b9d2d1f85ea3a6490"
+            },
+            {
+                "keyId": "03cd1e3ee02b543abd24540fbf78731f",
+                "key": "dfea67acbc4b513cd52370495c3354c7"
+            },
+            {
+                "keyId": "0e7b240148b65bef932dffcad53dee8e",
+                "key": "cad0a3c624e2bc2548abec44af285676"
+            }
+        ]
+    },
+    {
+        "name": "Jay Jagannath",
+        "id": "3115",
+        "category": "Devotional",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Jay_Jagannath_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/Jay_Jagannath_BTS/WDVLive/*~hmac=111a7d3e9755e3fe583c0c61205d15870eedca0f77d36504f7350e6b4073118f",
+        "logo": "https://img.media.jio.com/imagespublic/96/65/301809_1727708174670_p_medium.jpg",
+        "keys": [
+            {
+                "keyId": "5bd724fafa9c5061b4066876946346c0",
+                "key": "8f659783945dfe331bc5ff3e670b1824"
+            },
+            {
+                "keyId": "a6045174b1725cdfa10e0d9f0ea09126",
+                "key": "5698a9d743b6a06df9f338588f1ad8ac"
+            },
+            {
+                "keyId": "ee07d987edc15dd7b7a240da58ba0f0e",
+                "key": "08c8ee35dbcf1159b35ba1753cb1d7dd"
+            },
+            {
+                "keyId": "530bdf11a9b6597bb033d3ce697d18ec",
+                "key": "2ff433c191a8ce2778b1937efeb99ea0"
+            },
+            {
+                "keyId": "6fb1b84642c8503f8835eb4b47c71ab6",
+                "key": "2170caf7f0abe92a54e7fc61004deb69"
             }
         ]
     },
