@@ -2222,6 +2222,557 @@
         ]
     },
     {
+        "name": "DD Swayam Prabha 26",
+        "id": "3121",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_26_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_26_BTS/WDVLive/*~hmac=3f6f047ba40e60f13d63f474b8c7156448b6cea3b5738f7ef031b3625837c2ed",
+        "logo": "https://img.media.jio.com/tvpimages/4/40/301813_1756722547353_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "4182a089463156a0b7e5cd5ccc6fd57d",
+                "key": "ee274057057b4e48de9fe88900ac05b5"
+            },
+            {
+                "keyId": "a5c3c3ae2b71534c9953102c5fec5ba4",
+                "key": "db2c770e44d7f2aa76383c0bed7350bb"
+            },
+            {
+                "keyId": "171468b445815087b06d7440dc07165e",
+                "key": "cd6417e159415050daed413e84fb1761"
+            },
+            {
+                "keyId": "20be2f8671d356efad593cf399a68a88",
+                "key": "df172050bfdb62dbde04a4c47de9d559"
+            },
+            {
+                "keyId": "1c5bcbf7f9085c9d95f54a52b363394b",
+                "key": "983e77c3634029ee934dcedc8a643da0"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 29",
+        "id": "3124",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_29_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_29_BTS/WDVLive/*~hmac=ac03b39ac05be6c3a94728ce0e8cf71a3ce9caa606be06303102ad144cd4f556",
+        "logo": "https://img.media.jio.com/tvpimages/57/93/301818_1756722649096_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "8eb4f167b4445c17ad2d538895a13c3a",
+                "key": "3f17229a6f7397a26a1584fb4b0177c6"
+            },
+            {
+                "keyId": "beacba5ab0335f3b9e9e361b0c69f38b",
+                "key": "dad4cfd6561c704a82f4b0e856c52325"
+            },
+            {
+                "keyId": "73baf224dbb75a8ead0a061c5c715b83",
+                "key": "6fd7100de1dbd556754d5b45222cb778"
+            },
+            {
+                "keyId": "741fd17a4b0159e887b543e3fc726d0f",
+                "key": "634ddd4862ebac2664c1ae5008e1ba28"
+            },
+            {
+                "keyId": "81ada8df86d65ee6a9247ee29dbff012",
+                "key": "df0c8c609fcf8de3b5a6552d41ed237e"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 30",
+        "id": "3125",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_30_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_30_BTS/WDVLive/*~hmac=fc2cb6b4fc534a2cf3dbac692fdb13afb5215dce57e6957ceb615cf22c92007d",
+        "logo": "https://img.media.jio.com/tvpimages/59/35/301822_1756722719498_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "8151f08788c45cf88fa69f960e9aaf8e",
+                "key": "c9837745dab83a33f3c2720fd43fd5e7"
+            },
+            {
+                "keyId": "9f2f96e1332156d89c3b6dd6fb895e2c",
+                "key": "2b4e7e43c07c1901f93053e168ef9aed"
+            },
+            {
+                "keyId": "d86932c1834e513a877c321ea1ddf649",
+                "key": "216a6409fdfeb03002100eb20fe698f1"
+            },
+            {
+                "keyId": "4ba0651bc34551eea4a4f4dabfe1826e",
+                "key": "351aba30778eacced61232cd20bfce57"
+            },
+            {
+                "keyId": "e484845df2f75364b047150009b2c9d1",
+                "key": "54010cad3bc653dec590f1430d962bbe"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 27",
+        "id": "3122",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_27_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_27_BTS/WDVLive/*~hmac=6fff231c235b17e7c7359b6aeea7c8fe44e7b83b70a9bdf5b18496f464e55b46",
+        "logo": "https://img.media.jio.com/tvpimages/75/14/301814_1756722584962_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "8ec16d034c19584a82a7afde6bfdc950",
+                "key": "6cd8ebd7cbfc0b04806fe24cbf64709c"
+            },
+            {
+                "keyId": "4f59ef30058253fb8d656fa762a23f2d",
+                "key": "50dd4db0a91225ce4c8be73100f8cb8d"
+            },
+            {
+                "keyId": "c52d4f6edb6d53e88a359069a47e0de8",
+                "key": "d5676fcc2cb1877d7a8e53876f0f968c"
+            },
+            {
+                "keyId": "7713bd1f5ebe51468e948d3fee4678b5",
+                "key": "43b2eeb5e1ace8de651bdde601849696"
+            },
+            {
+                "keyId": "7031404a47e756c49a804207b15f77bf",
+                "key": "b5ab72522c6cfbfce24322dc3f3d728a"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 38",
+        "id": "3133",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_38_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_38_BTS/WDVLive/*~hmac=f3288cd38c9557031e88252de73c685130cb9bd90ce4e3050ed68f6ff9afd459",
+        "logo": "https://img.media.jio.com/tvpimages/56/14/301826_1756723034002_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "bc607ff8016254e0956392c5989f0e07",
+                "key": "267461222d401ed99694cbc7d74f6132"
+            },
+            {
+                "keyId": "6b408747080a5d46a50cb7256716d080",
+                "key": "cb2c50defe4ecf4dd286108e1c02328a"
+            },
+            {
+                "keyId": "d9391d4590dd5d579227d647295eaddd",
+                "key": "87128b112a0130678d50e50af840ef65"
+            },
+            {
+                "keyId": "8a61dd0d5e825588870b4e0643a257f4",
+                "key": "5882f0c7824b53cb7bf03b555d13aa8a"
+            },
+            {
+                "keyId": "df7f536c83575d418711f3132a7c1796",
+                "key": "ff2102894e6e8e1413ac42203718e0d7"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 25",
+        "id": "3120",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_25_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_25_BTS/WDVLive/*~hmac=d8596b006ac93794fb735d734b4e31cdf79d9f1b3c86718da317ddd3f335e3fb",
+        "logo": "https://img.media.jio.com/tvpimages/23/62/301812_1756722514682_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "64ac33694cc4557db41fff679be4e49c",
+                "key": "03d105f2ea5fd29a403b345a5acfbc20"
+            },
+            {
+                "keyId": "3d07265e67a35a1082b97b994745e02c",
+                "key": "b4de9e32279062324729c2830b38040f"
+            },
+            {
+                "keyId": "dc719dd0c8c75e0993afe7ad4887befa",
+                "key": "4b3f5f373bc7fd3f400c5657984a56fa"
+            },
+            {
+                "keyId": "c664ccc289a95be5b9d30dde4d0f8ffe",
+                "key": "6853cefc0968d9a153f6afc76404bd8b"
+            },
+            {
+                "keyId": "f242842d26f2505e9416d47bd5d26671",
+                "key": "dc925a6753baf3ec1b680019c0dfebcb"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 23",
+        "id": "3118",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_23_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_23_BTS/WDVLive/*~hmac=f511ad4660b6c6b0e78c28306adf1174c3296fb04b0fb56313aa468f8c82452e",
+        "logo": "https://img.media.jio.com/tvpimages/23/37/301810_1756722439388_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "cdd9a2d4cbb95d31ba2edd8f3413d168",
+                "key": "8a55585e93b45dd8a7ca855d9428ced4"
+            },
+            {
+                "keyId": "36a099ce35695f7eaac43acca74fd4d6",
+                "key": "cefb055661e543230f54b2237e6bbc05"
+            },
+            {
+                "keyId": "1abcb608e77054aa89219161c8a3a71d",
+                "key": "f8db270305868b1ceeca8afa54ff73d9"
+            },
+            {
+                "keyId": "2b67bb16591b59e3b857ddd40601c1dd",
+                "key": "9c248cdc15248f1e959a5ee85b652a03"
+            },
+            {
+                "keyId": "0e08f2214bd25b02b5aa2e957f8e4dce",
+                "key": "2aa0a4cc68f8c17cef3c501dfe4599c2"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 28",
+        "id": "3123",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_28_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_28_BTS/WDVLive/*~hmac=19e54da19ea24c01784b40e86706c0cbd9f07b9c9669673a214e3ebe721d59ca",
+        "logo": "https://img.media.jio.com/tvpimages/44/83/301816_1756722611726_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "f5c252234fd6520aac9ed93abe4b43b3",
+                "key": "1bd4f90d561fc2687378e75e854b872b"
+            },
+            {
+                "keyId": "d01df84ee6cf5763937f3ffcee23daf4",
+                "key": "cf62e85ce2fb9a39ee00896d862e31cc"
+            },
+            {
+                "keyId": "8de6ae3a1210528e96a99b817406e812",
+                "key": "5a7689045b16ed71f968cf8051f7f1d4"
+            },
+            {
+                "keyId": "2720409aa3c15ce2b1877ca832d54127",
+                "key": "a2b00d9b0fe6fde8f7b1b3bdf635bdcf"
+            },
+            {
+                "keyId": "603ed9b7b264570595ec670129225088",
+                "key": "768a7e6ea03da7dabcddb6cbbc4de478"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 33",
+        "id": "3128",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_33_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_33_BTS/WDVLive/*~hmac=ce45bd4547055117097a0d108f0c5ff0adaa134eb50fcb83e2322855091ffb00",
+        "logo": "https://img.media.jio.com/tvpimages/97/47/301825_1756722831104_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "b9fdba764bef59ffb59d49e93ccb1146",
+                "key": "3333c676838869d7976ae3f57f4fce27"
+            },
+            {
+                "keyId": "52e31e199eb953f4b1da023f72293a1a",
+                "key": "7f3bab83c5153632f73100783b18ab9e"
+            },
+            {
+                "keyId": "48cd108d30175cd1b2b7752ef5ff9073",
+                "key": "8f0d7da43019c1bfab9554532a94abca"
+            },
+            {
+                "keyId": "58b6170495cd59afaf478e7177030c77",
+                "key": "21ebbb426793c33819b53073d4287dd0"
+            },
+            {
+                "keyId": "a7be0a3aa2915e04af7e133e4106dab3",
+                "key": "357d571d9b74bb66dcf9d59cb12bde91"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 39",
+        "id": "3134",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_39_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_39_BTS/WDVLive/*~hmac=398f4d4fb4ff8d50616593c2a8776250959d2485c6a9714be7163c9ee6ab4039",
+        "logo": "https://img.media.jio.com/tvpimages/8/67/301829_1756723086111_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "75d0b504381553d6b4aa5d0bbdddae2f",
+                "key": "0f7236118c3e755e426d37404d2a3b35"
+            },
+            {
+                "keyId": "4a60813480e454e19186906968f33ec2",
+                "key": "0ce9bc96424b2285ab62df91eda8103e"
+            },
+            {
+                "keyId": "9f8eeb5529bb527e9e83b092543f66d2",
+                "key": "58f4beb2e20b25ef7cc311310285783b"
+            },
+            {
+                "keyId": "2dec03e9a2195f4cbe4ea9a9f1c5a242",
+                "key": "36d26a653c3adc08ef984d697faac51d"
+            },
+            {
+                "keyId": "b1fdbd0f89d55608b1ac9865f8125e98",
+                "key": "8d1e1b86ea3c669e1b18b4ad5f99a6a0"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 36",
+        "id": "3131",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_36_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_36_BTS/WDVLive/*~hmac=a794a94ff5fb27ae98831ba492883f6e6c576be127bf07f6a2b764cef10c284d",
+        "logo": "https://img.media.jio.com/tvpimages/51/18/301817_1756722971863_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "02b43ac7e01c5de99f15d2895a303023",
+                "key": "41c201b020f17d924586873a81dc33ee"
+            },
+            {
+                "keyId": "efd98fdeed7858f7b06c290cfeb439fc",
+                "key": "78480ce34e3f53e634ac50717c649804"
+            },
+            {
+                "keyId": "6de484c31bc750e1a015b2f7421a6a57",
+                "key": "8265102885ba1b9851cafe0e1ac87f25"
+            },
+            {
+                "keyId": "557d06c8142951adbdbc4d123f8987d2",
+                "key": "d03714e73289b85c2d7a5a491ffe4e87"
+            },
+            {
+                "keyId": "27a326ceb6c75d909b4635aa6574c2ce",
+                "key": "92c5e8fd10ed71a24ae40d2e51534e6e"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 37",
+        "id": "3132",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_37_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_37_BTS/WDVLive/*~hmac=d62ae765307b3f6e3398a806444851ea83d24af81212d5ae35bfb3dd799d9194",
+        "logo": "https://img.media.jio.com/tvpimages/27/5/301823_1756723005496_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "668aa581fa815ad09f26059f43535071",
+                "key": "734a9201b06e121d26dae0e2b8f3833f"
+            },
+            {
+                "keyId": "79a75cfeae715c11b8dee36fc3af2b97",
+                "key": "58557b36602affa6e912c54839d7f4c8"
+            },
+            {
+                "keyId": "c918424bb5d3541e95a9c82f39085944",
+                "key": "b81c04989257ab70bb8c3d2b5df1b2c0"
+            },
+            {
+                "keyId": "e29447ef340b5a8e93db23e6bf902aa7",
+                "key": "292a1d6baa362ec7e07ec98b2a69ea31"
+            },
+            {
+                "keyId": "a52e67dbe70857648865ae44b60f0b5a",
+                "key": "1292385402554203293567c6a8020424"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 24",
+        "id": "3119",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_24_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_24_BTS/WDVLive/*~hmac=bc7e824a18839e6d77fdd39e98298683c314a3dc86ba94c9be937e61c66117d2",
+        "logo": "https://img.media.jio.com/tvpimages/43/46/301811_1756722475995_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "17786c91320d5af6b24fdaa5e3ff32ba",
+                "key": "22682aed6f3bb81ebea25136e6b8c7bf"
+            },
+            {
+                "keyId": "19ae7284ff885017a3e0d436bc3659ed",
+                "key": "9528ac329f94bed7584682352cd34555"
+            },
+            {
+                "keyId": "1c6b48e385555704810f33c77b7964a2",
+                "key": "978859ae8e7c83381099ada6bbfe9fb5"
+            },
+            {
+                "keyId": "980fd0a67c9a5dafae7ac409e58fa9b7",
+                "key": "5610597f8f5230e652da3126cdcd9ccc"
+            },
+            {
+                "keyId": "d3bf93d164e45fd097646ee1570f1b3b",
+                "key": "048c78bbccd5ff9944d599ace98c62ce"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 34",
+        "id": "3129",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_34_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_34_BTS/WDVLive/*~hmac=416e75f384ad6cd2a9d1039fd112c3b52175837331a5c15608dce58f28a91d3e",
+        "logo": "https://img.media.jio.com/tvpimages/20/3/301827_1756722874663_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "c35152110482597c9060a65cf36fd1f9",
+                "key": "fe7a39276a207fe5ce2727025e0542c7"
+            },
+            {
+                "keyId": "f0d1079ea95957358bd3576850184264",
+                "key": "e771fca23623bbd4e2544fd299763a56"
+            },
+            {
+                "keyId": "c5ebf8afae23593b8462b183c95dfa1d",
+                "key": "abe61b2814d93f1b6ab092185e3bd59d"
+            },
+            {
+                "keyId": "ca66475c9c0e516893cc0b7528dfbc9c",
+                "key": "44dae7a0f91a84a644ba8f669dbdf977"
+            },
+            {
+                "keyId": "cb66844edf6851008e4dee6077c63598",
+                "key": "a8fad3e077be6dcf9a86bbe2b95f4acf"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 32",
+        "id": "3127",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_32_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_32_BTS/WDVLive/*~hmac=cabea14a0e658bad2d55febf56c4cf682fe9a66bb39d81b186b64008e42bd3f3",
+        "logo": "https://img.media.jio.com/tvpimages/32/32/301824_1756722795363_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "3806d5ba8f5857f1a3c7afc82641e59b",
+                "key": "8f6da41ea473916860229b7a7273b35a"
+            },
+            {
+                "keyId": "1309007ee0fa5d1c98ff01f158b9cf56",
+                "key": "27d50c4bc9769db923bc6f7d49beea98"
+            },
+            {
+                "keyId": "35497cee799a5e41be2a7aafdd14d788",
+                "key": "f3c9b4eba6720643f41d198ea6bc3774"
+            },
+            {
+                "keyId": "176a2f1b142c5a4da0f40c7b6fc81438",
+                "key": "fd51e80ff43a2565e4e8522c5a04e4b0"
+            },
+            {
+                "keyId": "923224dd4fc0594db98587a442c738ff",
+                "key": "2b6ced4f919c6f5abe620e73fa970d81"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 31",
+        "id": "3126",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_31_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_31_BTS/WDVLive/*~hmac=e55a9e5f9e5125012a847f3ee27612607b82b67e768d11c1889def252ee5afd6",
+        "logo": "https://img.media.jio.com/tvpimages/58/85/301842_1756722762637_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "f944d90f972355cca29491c011aa660f",
+                "key": "c807476e4d06b3107a7f528adefda6a1"
+            },
+            {
+                "keyId": "b75271a7820b5851a6e23fe30c94a5de",
+                "key": "ad2e43443f05f96c3d895dcb2ecae974"
+            },
+            {
+                "keyId": "200d02942a8e5c5db41e4d9bebe57654",
+                "key": "18f1b1d1bed7ddbf9a3bf4c971c0994c"
+            },
+            {
+                "keyId": "4d9c962656bf5249805071428419d30e",
+                "key": "f43f58d02b4c09aec5de8a8b47e5883c"
+            },
+            {
+                "keyId": "5aedf7fb980d5245891ad026f8401f28",
+                "key": "9eb3647cabac04538c999f50714fc67f"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 40",
+        "id": "3135",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_40_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_40_BTS/WDVLive/*~hmac=a4f307397f9acbe315952a536eed32535068d94c2912cbbcd05caea8c81d158f",
+        "logo": "https://img.media.jio.com/tvpimages/2/68/301830_1756723117335_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "062326fff9535ef0a799146ff03a51cc",
+                "key": "84e85fed0ddfc35a5556ad9779694e8c"
+            },
+            {
+                "keyId": "98cd8f3f12c75c91ba8ca2a635efb037",
+                "key": "5a147258029df77d1fd671f02fca17fb"
+            },
+            {
+                "keyId": "9f600c9913e857f88bed23ec371c0586",
+                "key": "3f54c8c52382455f20872181a9102a8c"
+            },
+            {
+                "keyId": "bfd18ead4d0c51fa8bd0c552094bd128",
+                "key": "6e777751a66d277f9c7fc84a223060cc"
+            },
+            {
+                "keyId": "a13f190c560c56cebd190af8407492f6",
+                "key": "31d4a472520f565d1ad89d253ab9ef88"
+            }
+        ]
+    },
+    {
+        "name": "DD Swayam Prabha 35",
+        "id": "3130",
+        "category": "Education",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_35_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/DD_SWAYAM_PRABHA_35_BTS/WDVLive/*~hmac=a1d225f32c1dbeb773d39a33889566f02f40d12998e4866bd5287d67686d061a",
+        "logo": "https://img.media.jio.com/tvpimages/54/3/301828_1756722924628_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "4ad4e558c27259febf8bff6e7956e2ca",
+                "key": "f79dcb2daf7f449f6692a70f805c30d7"
+            },
+            {
+                "keyId": "4bb991404ae85ab794106958b8743ab8",
+                "key": "532f5359839a6046fe57ef2251f3f7dc"
+            },
+            {
+                "keyId": "47c882c6d463574b8654e5111058e8a8",
+                "key": "dd7f06e26dae507a87043a339a62183c"
+            },
+            {
+                "keyId": "de2d53e9efc15a14b477b008be9bc152",
+                "key": "bed209c64e80442bcb5e572cb4bb6c70"
+            },
+            {
+                "keyId": "98a9fdaff005559bb0c3e37676df8a14",
+                "key": "d44902bdd38260d8d7f818097a35a7b8"
+            }
+        ]
+    },
+    {
+        "name": "All Women's Sports Network",
+        "id": "3146",
+        "category": "News",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AWSN_BTS/WDVLive/index.mpd?__hdnea__=st=1796556917~exp=1796578517~acl=/bpk-tv/AWSN_BTS/WDVLive/*~hmac=be36d53f34ee565819e1bc30a0d0c233946ead8bcf97536be276c11b74d4dfcf",
+        "logo": "https://img.media.jio.com/tvpimages/53/83/301858_1754651495575_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "f5fd4e9353185c4ea4cd2f138c23e847",
+                "key": "4ac51e44d6da708e222baa0dc3fc7fb8"
+            },
+            {
+                "keyId": "74e4a4a3246b5fc1b4ec8dd4485dc24b",
+                "key": "9c7a2642730120c663ce4b0a902f36c9"
+            },
+            {
+                "keyId": "19c2041ed74f5627a99492339c8bbb13",
+                "key": "ee4c87bc6a4575615205a413638bdea8"
+            },
+            {
+                "keyId": "90cfc0d2b1cf52d4bb3d0feded6b14e2",
+                "key": "b8f3cbca1e3af05e050919db9cdb6e0a"
+            },
+            {
+                "keyId": "3dd96688168a5de08526aeda68198a57",
+                "key": "be0288ef97b3eebfa3ba85b7290d59ef"
+            }
+        ]
+    },
+    {
         "name": "PM e Vidya 07",
         "id": "404",
         "category": "Education",
@@ -2653,6 +3204,122 @@
             {
                 "keyId": "8617f30c72615b0f931f69707c5af9ab",
                 "key": "b801ae7991c063b57fbda6b4ec9520af"
+            }
+        ]
+    },
+    {
+        "name": "Sri Naga Sai Mandir",
+        "id": "3221",
+        "category": "Devotional",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sri_Naga_Sai_Mandir_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Sri_Naga_Sai_Mandir_BTS/WDVLive/*~hmac=bf740159aa516935954a67c63c605a2b47805ebd765c98cd76cd9ac5bc477a35",
+        "logo": "https://img.media.jio.com/tvpimages/8/61/302147_1752577835795_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "8e72115bfbd05ac08bb584aa72ff1322",
+                "key": "56690a8467ee51aa4a56ca85a99327fc"
+            },
+            {
+                "keyId": "33afbbb96edf57549bf462106a01b9dd",
+                "key": "b4231873fc55287f2ed0ccd436374ca4"
+            },
+            {
+                "keyId": "a1920c7ac1a3578da8abbdf3b1e706d3",
+                "key": "66a231822c751daa677c253ab64e8084"
+            },
+            {
+                "keyId": "f6f47ed849fc5b709ee2294bb6a253f9",
+                "key": "77a964178cbcbdb78cba1dd5b4c31c9e"
+            },
+            {
+                "keyId": "85aa04aa27025f559aab8820f603c1b4",
+                "key": "d698fd06d8e92b6a30c159d24b193ba5"
+            }
+        ]
+    },
+    {
+        "name": "Star Kiran",
+        "id": "3267",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Kiran_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Star_Kiran_BTS/WDVLive/*~hmac=0746424de2a577358c9cd865106640592fa2a58b222ef90695ecc734483506f8",
+        "logo": "https://img.media.jio.com/tvpimages/90/89/302097_1753202437913_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "350f37894c66501abdfa5afeeaa2e5b2",
+                "key": "555e83a04044351de7716295420b6a94"
+            },
+            {
+                "keyId": "fa5f352453f75410b4cb6a1ffc361f08",
+                "key": "37ccbfb6080398738b30eef0a75f87f2"
+            },
+            {
+                "keyId": "557e64527db65183a1a59a95fc506b2c",
+                "key": "8394f29e015b5afb939821d12dba2983"
+            },
+            {
+                "keyId": "b9f63d2bbf3659d39d4bc3b2a52becf8",
+                "key": "65fa97e1275cdc60ff5f041134d9b7e7"
+            },
+            {
+                "keyId": "ec7dbb625d6d5da0a008a52f0fd4c2d4",
+                "key": "d37e0685cbe70f733bb906cb80f1e972"
+            }
+        ]
+    },
+    {
+        "name": "Vijay Takkar",
+        "id": "3269",
+        "category": "Music",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Vijay_Takkar_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Vijay_Takkar_BTS/WDVLive/*~hmac=1e0c3e0bcb01bb9f8b40b9d8dec40646f0334dfec326c3e13173ef56637291c4",
+        "logo": "https://img.media.jio.com/tvpimages/35/14/302111_1753203108690_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "ca24bbee0a98508ba7c1bc36959c73e8",
+                "key": "33d03ba3ae881da0bb1d9b60e11c6301"
+            },
+            {
+                "keyId": "30e951289db8567394f9155cb4b79161",
+                "key": "7d163961e3bea481b63965bf0434f25e"
+            },
+            {
+                "keyId": "ecd85cf78cba57e0a1a7af231c8ad869",
+                "key": "7e70695b6d37c24e558d2b989a737357"
+            },
+            {
+                "keyId": "8c689bc5bdec5ab7950c6855948265a1",
+                "key": "ce2686b7126bdee7247016d3cd5b9869"
+            },
+            {
+                "keyId": "20a3a141ee4d541d9d0d2fa82571570d",
+                "key": "1065e2297c9a62b1579fd7c2575b5cff"
+            }
+        ]
+    },
+    {
+        "name": "Vijay Super HD",
+        "id": "3266",
+        "category": "Entertainment",
+        "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Vijay_Super_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Vijay_Super_HD_BTS/WDVLive/*~hmac=4e22dcc5d31aa6bbc5877253018fc24f61098ce40c6b39c77c39921ea33e5061",
+        "logo": "https://img.media.jio.com/tvpimages/15/60/302095_1753203027479_l_medium.jpg",
+        "keys": [
+            {
+                "keyId": "cb47e3a24de1530cb05926bcb2b10beb",
+                "key": "7ecea8f82b965bb8f21acc15542953e2"
+            },
+            {
+                "keyId": "a4a84d500c055124b5d5c1a4d47e6078",
+                "key": "c1afc772919d1303165d89c2813d019a"
+            },
+            {
+                "keyId": "ca431fb14cba57babd7f6daedc644f3a",
+                "key": "a3643244b931bed33bf87a6f8fcd55b1"
+            },
+            {
+                "keyId": "7172f838afcc5ce08f4023af4af63984",
+                "key": "0a2ce4ffcbcd28e73f907a928c78829a"
+            },
+            {
+                "keyId": "787601f214205ef88c2e37c43539f629",
+                "key": "6d3a6a6a7cac6b3810d364c40be5220a"
             }
         ]
     },
